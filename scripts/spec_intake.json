@@ -1,0 +1,20 @@
+[
+ {"name":"N1_intake_basics","query":"recruitment intake meeting with hiring manager questions checklist guide","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N2_intake_form","query":"job requisition intake form template questions structured hiring manager briefing","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N3_intake_process","query":"recruiter intake meeting best practices step by step how to run kickoff hiring manager","engines":["tinyfish","langsearch"],"max_results":6},
+ {"name":"N4_kickoff","query":"intake kickoff meeting recruitment alignment SLA process hiring manager expectations","engines":["keenable","langsearch"],"max_results":6},
+ {"name":"N5_questions_deep","query":"questions to ask hiring manager during intake must have nice to have requirements","engines":["tinyfish","ddgs"],"max_results":6},
+ {"name":"N6_scorecard","query":"hiring manager scorecard job spec success profile creation guide recruiting","engines":["keenable","tinyfish"],"max_results":6},
+ {"name":"N7_requistion_quality","query":"poorly written job requisition intake causes bad hire mismatch案例","engines":["langsearch","ddgs"],"max_results":6},
+ {"name":"N8_agency_brief","query":"recruitment agency brief template client take client brief vacancy details","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N9_discovery","query":"recruitment discovery call structure questions recruiting agency new client onboarding","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N10_jd_quality","query":"how to write effective job description screening criteria false negatives research","engines":["langsearch","keenable"],"max_results":6},
+ {"name":"N11_success_profile","query":"success profile vs job description competency based hiring definition outcomes","engines":["tinyfish","langsearch"],"max_results":6},
+ {"name":"N12_positioning","query":"intake meeting sales qualification hiring manager EVP candidate pitch role selling","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N13_mismatch_cost","query":"cost of mis-hire bad hire research study percentage salary","engines":["langsearch","keenable"],"max_results":6},
+ {"scope_check":true,"name":"N14_intake_AI","query":"AI job intake requirements extraction LLM structured hiring intake automation","engines":["tinyfish","langsearch"],"max_results":6},
+ {"name":"N15_playbooks","query":"recruitment intake playbook examples PDF guide agency new requisition process","engines":["tinyfish","keenable"],"max_results":6},
+ {"name":"N16_ru_intake","query":"заявка на подбор персонала анкета заказчика брифинг рекрутер вопросы шаблон","engines":["ddgs","keenable"],"max_results":6},
+ {"name":"N17_ru_agency","query":"кадровое агентство заявка на специалиста бриф с заказчиком снятие заявки регламент","engines":["ddgs","keenable"],"max_results":6},
+ {"name":"N18_360","query":"recruiter consultative approach hiring manager partnership trust intake discovery","engines":["langsearch","tinyfish"],"max_results":6}
+]

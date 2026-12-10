@@ -1,0 +1,1089 @@
+<!doctype html>
+<html dir="ltr" lang="ru-RU" prefix="og: https://ogp.me/ns#"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>window.dataLayer=window.dataLayer||[];function hmGtag(){dataLayer.push(arguments)}(function () {
+  if (window.HM_CONSENT_MODE === "preview") {
+    var pv = (location.search.match(/[?&]hm_consent_preview=([01])/) || [])[1];
+    try {
+      if (pv === "1") localStorage.setItem("hm_consent_preview", "1");
+      if (pv === "0") localStorage.removeItem("hm_consent_preview");
+      if (localStorage.getItem("hm_consent_preview") !== "1") return;
+    } catch (e) { return; }
+  }
+  var Z = " Atlantic/Azores Atlantic/Canary Atlantic/Madeira Atlantic/Reykjavik Africa/Ceuta America/Cayenne America/Guadeloupe America/Marigot America/Martinique Indian/Mayotte Indian/Reunion Europe/Amsterdam Europe/Athens Europe/Belfast Europe/Berlin Europe/Bratislava Europe/Brussels Europe/Bucharest Europe/Budapest Europe/Busingen Europe/Copenhagen Europe/Dublin Europe/Helsinki Europe/Lisbon Europe/Ljubljana Europe/London Europe/Luxembourg Europe/Madrid Europe/Malta Europe/Mariehamn Europe/Oslo Europe/Paris Europe/Prague Europe/Riga Europe/Rome Europe/Sofia Europe/Stockholm Europe/Tallinn Europe/Vaduz Europe/Vienna Europe/Vilnius Europe/Warsaw Europe/Zagreb Europe/Zurich Asia/Nicosia Europe/Nicosia Asia/Famagusta ";
+  var tz = "";
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  var ss = null;
+  try { ss = window.sessionStorage; } catch (e) {}
+  function ssGet(k) { try { return ss ? ss.getItem(k) || "" : ""; } catch (e) { return ""; } }
+  function ssSet(k, v) { try { if (ss) ss.setItem(k, v); } catch (e) {} }
+  function ssDel(k) { try { if (ss) ss.removeItem(k); } catch (e) {} }
+
+  var go = (location.search.match(/[?&]hm_go=([a-z0-9_-]{1,32})/i) || [])[1] || "";
+  if (go) {
+    try {
+      var s = location.search.replace(/([?&])hm_go=[^&#]*&?/gi, "$1").replace(/[?&]$/, "");
+      history.replaceState(history.state, "", location.pathname + s + location.hash);
+    } catch (e) {}
+  } else {
+    go = ssGet("hm_go");
+    if (!/^[a-z0-9_-]{1,32}$/i.test(go)) go = "";
+  }
+
+  var undet = !tz || /^(UTC|GMT|Etc\/)/i.test(tz);
+  var eu = (!undet && Z.indexOf(" " + tz + " ") > -1) || (undet && !!go);
+  var q = [];
+  var D = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" };
+  var G = { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" };
+  function val() { var m = document.cookie.match(/(?:^|;\s*)hm_consent=(granted|denied)/); return m ? m[1] : ""; }
+  function blocked() { var v = val(); return v === "denied" || (eu && v !== "granted"); }
+  function setCookie(n, v) { document.cookie = n + "=" + v + ";path=/;max-age=" + 30 * 86400 + ";SameSite=Lax"; }
+  function ensureVid() {
+    if (/(?:^|;\s*)hm_vid=/.test(document.cookie)) return;
+    var r = "";
+    for (var i = 0; i < 16; i++) r += Math.floor(Math.random() * 16).toString(16);
+    setCookie("hm_vid", r);
+  }
+  function purge() {
+    var h = location.hostname.replace(/^www\./, "");
+    document.cookie.split(";").forEach(function (c) {
+      var n = c.split("=")[0].trim();
+      if (/^(hm_src|hm_vid|_ga.*|_gid)$/.test(n)) {
+        document.cookie = n + "=;path=/;max-age=0";
+        document.cookie = n + "=;path=/;max-age=0;domain=." + h;
+      }
+    });
+    try { ["hm_land", "hm_land_ts", "hm_utm", "hm_utm_ts"].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {}
+  }
+
+  window.hmConsentEU = eu;
+  window.hmConsentValue = val;
+  window.hmConsentBlocked = blocked;
+  window.hmConsentRun = function (f) { if (blocked()) q.push(f); else f(); };
+  window.hmConsentGrant = function () {
+    hmGtag("consent", "update", G);
+    while (q.length) { try { q.shift()(); } catch (e) {} }
+    ensureVid();
+  };
+  window.hmConsentDeny = function () { hmGtag("consent", "update", D); q = []; purge(); ssDel("hm_go"); };
+
+  var v = val();
+  if (v === "granted") {
+    hmGtag("consent", "default", G);
+  } else if (v === "denied") {
+    hmGtag("consent", "default", D);
+    purge();
+  } else if (eu) {
+    hmGtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", wait_for_update: 500 });
+  } else {
+    hmGtag("consent", "default", G);
+  }
+
+  if (go) {
+    if (blocked() && v !== "denied") ssSet("hm_go", go);
+    window.hmConsentRun(function () { setCookie("hm_src", encodeURIComponent(go)); ensureVid(); ssDel("hm_go"); });
+  } else if (!blocked() && /[?&]utm_source=/i.test(location.search)) {
+    ensureVid();
+  }
+})();</script>
+<title>Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика</title>
+<link rel="alternate" hreflang="ru" href="https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/" />
+
+		<!-- All in One SEO 5.0.6.2 - aioseo.com -->
+	<meta name="description" content="Шаблон заявки на подбор персонала и пример заполнения. Какие вопросы задать заказчику, как согласовать требования, этапы отбора и обратную связь." />
+	<meta name="robots" content="max-image-preview:large" />
+	<meta name="author" content="Редакция HUNT ME"/>
+	<meta name="google-site-verification" content="YSjcU8wVhBiYwS_4s6o6HVjf4UNVE4BUKMKRvgEHMgI" />
+	<link rel="canonical" href="https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/" />
+		<meta name="generator" content="All in One SEO (AIOSEO) 5.0.6.2" />
+		<meta property="og:locale" content="ru_RU" />
+		<meta property="og:site_name" content="HUNT ME Partner Platform" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика" />
+		<meta property="og:description" content="Шаблон заявки на подбор персонала и пример заполнения. Какие вопросы задать заказчику, как согласовать требования, этапы отбора и обратную связь." />
+		<meta property="og:url" content="https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/" />
+		<meta property="og:image" content="https://huntme.partners/wp-content/uploads/2024/10/855292efcd44f279508651c5804f6384.png" />
+		<meta property="og:image:secure_url" content="https://huntme.partners/wp-content/uploads/2024/10/855292efcd44f279508651c5804f6384.png" />
+		<meta property="og:image:width" content="1230" />
+		<meta property="og:image:height" content="630" />
+		<meta property="article:published_time" content="2026-11-30T18:30:40+00:00" />
+		<meta property="article:modified_time" content="2026-11-30T18:30:43+00:00" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика" />
+		<meta name="twitter:description" content="Шаблон заявки на подбор персонала и пример заполнения. Какие вопросы задать заказчику, как согласовать требования, этапы отбора и обратную связь." />
+		<meta name="twitter:image" content="https://huntme.partners/wp-content/uploads/2024/10/855292efcd44f279508651c5804f6384.png" />
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"BlogPosting","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#blogposting","name":"\u0411\u0440\u0438\u0444 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430: \u0447\u0442\u043e \u0440\u0435\u043a\u0440\u0443\u0442\u0435\u0440\u0443-\u0444\u0440\u0438\u043b\u0430\u043d\u0441\u0435\u0440\u0443 \u0443\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0443 \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430","headline":"\u0411\u0440\u0438\u0444 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430: \u0447\u0442\u043e \u0440\u0435\u043a\u0440\u0443\u0442\u0435\u0440\u0443-\u0444\u0440\u0438\u043b\u0430\u043d\u0441\u0435\u0440\u0443 \u0443\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0443 \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430","author":{"@id":"https:\/\/huntme.partners\/#organization"},"publisher":{"@id":"https:\/\/huntme.partners\/#organization"},"image":{"@type":"ImageObject","url":"https:\/\/huntme.partners\/wp-content\/uploads\/2026\/11\/06dd02200ea1c6e80dbd5d8d03ce72dd.png","width":1666,"height":944},"datePublished":"2026-11-30T21:30:40+03:00","dateModified":"2026-11-30T21:30:43+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#webpage"},"isPartOf":{"@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#webpage"},"articleSection":"\u041e\u0444\u0442\u043e\u043f, \u0437\u0430\u0440\u0430\u0431\u043e\u0442\u043e\u043a"},{"@type":"BreadcrumbList","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/#listItem","position":1,"name":"\u0413\u043b\u0430\u0432\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430","item":"https:\/\/huntme.partners\/ru\/","nextItem":{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/blog\/offtop\/#listItem","name":"\u041e\u0444\u0442\u043e\u043f"}},{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/blog\/offtop\/#listItem","position":2,"name":"\u041e\u0444\u0442\u043e\u043f","item":"https:\/\/huntme.partners\/ru\/blog\/offtop\/","nextItem":{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#listItem","name":"\u0411\u0440\u0438\u0444 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430: \u0447\u0442\u043e \u0440\u0435\u043a\u0440\u0443\u0442\u0435\u0440\u0443-\u0444\u0440\u0438\u043b\u0430\u043d\u0441\u0435\u0440\u0443 \u0443\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0443 \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430"},"previousItem":{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/#listItem","name":"\u0413\u043b\u0430\u0432\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430"}},{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#listItem","position":3,"name":"\u0411\u0440\u0438\u0444 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430: \u0447\u0442\u043e \u0440\u0435\u043a\u0440\u0443\u0442\u0435\u0440\u0443-\u0444\u0440\u0438\u043b\u0430\u043d\u0441\u0435\u0440\u0443 \u0443\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0443 \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430","previousItem":{"@type":"ListItem","@id":"https:\/\/huntme.partners\/ru\/blog\/offtop\/#listItem","name":"\u041e\u0444\u0442\u043e\u043f"}}]},{"@type":"Organization","@id":"https:\/\/huntme.partners\/#organization","name":"HUNT ME","alternateName":"HUNTME","url":"https:\/\/huntme.partners\/","description":"Partner platform for earning through recruiting. 7 offers, CPA up to $1,000, weekly payouts in USDT.","logo":{"@type":"ImageObject","@id":"https:\/\/huntme.partners\/#organizationLogo","url":"https:\/\/huntme.partners\/wp-content\/uploads\/2024\/05\/cropped-%D0%9B%D0%BE%D0%B3%D0%BE_.png","contentUrl":"https:\/\/huntme.partners\/wp-content\/uploads\/2024\/05\/cropped-%D0%9B%D0%BE%D0%B3%D0%BE_.png","width":512,"height":512,"caption":"HUNT ME"},"image":{"@id":"https:\/\/huntme.partners\/#organizationLogo"},"sameAs":["https:\/\/www.youtube.com\/@HUNT_ME","https:\/\/t.me\/huntme_webinar_bot"]},{"@type":"WebPage","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#webpage","url":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/","name":"\u0411\u0440\u0438\u0444 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430: \u0447\u0442\u043e \u0440\u0435\u043a\u0440\u0443\u0442\u0435\u0440\u0443-\u0444\u0440\u0438\u043b\u0430\u043d\u0441\u0435\u0440\u0443 \u0443\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0443 \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430","description":"\u0428\u0430\u0431\u043b\u043e\u043d \u0437\u0430\u044f\u0432\u043a\u0438 \u043d\u0430 \u043f\u043e\u0434\u0431\u043e\u0440 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430 \u0438 \u043f\u0440\u0438\u043c\u0435\u0440 \u0437\u0430\u043f\u043e\u043b\u043d\u0435\u043d\u0438\u044f. \u041a\u0430\u043a\u0438\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b \u0437\u0430\u0434\u0430\u0442\u044c \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0443, \u043a\u0430\u043a \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u0442\u044c \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f, \u044d\u0442\u0430\u043f\u044b \u043e\u0442\u0431\u043e\u0440\u0430 \u0438 \u043e\u0431\u0440\u0430\u0442\u043d\u0443\u044e \u0441\u0432\u044f\u0437\u044c.","inLanguage":"ru-RU","isPartOf":{"@id":"https:\/\/huntme.partners\/#website"},"breadcrumb":{"@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#breadcrumblist"},"author":{"@id":"https:\/\/huntme.partners\/#organization"},"creator":{"@id":"https:\/\/huntme.partners\/#organization"},"image":{"@type":"ImageObject","url":"https:\/\/huntme.partners\/wp-content\/uploads\/2026\/11\/06dd02200ea1c6e80dbd5d8d03ce72dd.png","@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#mainImage","width":1666,"height":944},"primaryImageOfPage":{"@id":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/#mainImage"},"datePublished":"2026-11-30T21:30:40+03:00","dateModified":"2026-11-30T21:30:43+03:00"},{"@type":"WebSite","@id":"https:\/\/huntme.partners\/#website","url":"https:\/\/huntme.partners\/","name":"HUNT ME","alternateName":"HUNTME","description":"Partner platform for earning through recruiting. 7 offers, CPA up to $1,000, weekly payouts in USDT.","inLanguage":["en-US","ru-RU","es-ES","pt-BR"],"publisher":{"@id":"https:\/\/huntme.partners\/#organization"}}]}
+		</script>
+		<!-- All in One SEO -->
+
+<style>body{background:#131419;color:#fff}</style><link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Заработок на HR-трафике с HUNT ME: Модельный бизнес &raquo; Лента" href="https://huntme.partners/ru/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Заработок на HR-трафике с HUNT ME: Модельный бизнес &raquo; Лента комментариев" href="https://huntme.partners/ru/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Заработок на HR-трафике с HUNT ME: Модельный бизнес &raquo; Лента комментариев к &laquo;Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика&raquo;" href="https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://huntme.partners/ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://huntme.partners/ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F&#038;format=xml" />
+<style id="animation-fix">[data-animate]{opacity:1!important;transform:none!important}</style><script>document.addEventListener("DOMContentLoaded",function(){var f=document.getElementById("animation-fix");if(f){setTimeout(function(){document.querySelectorAll("[data-animate]").forEach(function(e){e.classList.add("is-visible")});f.remove()},600)}});</script>		<!-- This site uses the Google Analytics by MonsterInsights plugin v11.3.1 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-5KY405K941"  data-cfasync="false" data-wpfc-render="false" async></script>
+			<script data-cfasync="false" data-wpfc-render="false">
+				var mi_version = '11.3.1';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/huntme.partners\/ru\/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-5KY405K941',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-5KY405K941', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<link rel='stylesheet' id='hm3-pages-css' href='https://huntme.partners/wp-content/themes/hunt/css/hm3-pages.css?ver=1794002534' media='all' />
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"ru","expires":"Fri, 11 Dec 2026 22:43:00 GMT","maxAge":86400,"path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=540000"></script>
+<script async data-wp-strategy="async" id="monsterinsights-frontend-script-js" src="https://huntme.partners/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js?ver=11.3.1"></script>
+<script data-cfasync="false" data-wpfc-render="false" id='monsterinsights-frontend-script-js-extra'>var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/huntme.partners\/ru\/","hash_tracking":"false","v4_id":"G-5KY405K941"};</script>
+<script id="jquery-core-js" src="https://huntme.partners/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://huntme.partners/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="wpml-browser-redirect-js-extra">
+var wpml_browser_redirect_params = {"pageLanguage":"ru","languageUrls":{"ru_ru":"https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/","ru":"https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/"},"languages":[{"code":"ru","language":"ru","country":"RU","locale":"ru_ru","url":"https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/"}],"cookie":{"name":"_icl_visitor_lang_js","domain":"huntme.partners","path":"/","expiration":24},"firstVisitMode":"redirect","allLanguages":[{"code":"en","url":"https://huntme.partners/","missing":true},{"code":"pt-br","url":"https://huntme.partners/pt-br/","missing":true},{"code":"ru","url":"https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/","missing":false},{"code":"es","url":"https://huntme.partners/es/","missing":true}],"siteOrigins":["https://huntme.partners"],"isSearch":"","chosenLanguage":{"enabled":false,"languages":["en","pt-br","ru","es"],"cookie":{"name":"_icl_visitor_chosen_lang","domain":"huntme.partners","path":"/","maxAge":2592000}}};
+//# sourceURL=wpml-browser-redirect-js-extra
+</script>
+<script id="wpml-browser-redirect-js-before">
+(function () {
+  try {
+    var p = window.wpml_browser_redirect_params;
+    if (!p || !p.languageUrls) return;
+    var u = p.languageUrls, own = String(p.pageLanguage || '').toLowerCase();
+    var defUrl = u["en"], ownUrl = u[own] || u[own.replace(/-/g, '_')];
+    for (var k in u) {
+      if (Object.prototype.hasOwnProperty.call(u, k) && (u[k] === defUrl || u[k] === ownUrl)) delete u[k];
+    }
+  } catch (e) {}
+})();
+//# sourceURL=wpml-browser-redirect-js-before
+</script>
+<script data-wp-strategy="defer" defer id="wpml-browser-redirect-js" src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/dist/js/browser-redirect/app.js?ver=540000"></script>
+<link rel="https://api.w.org/" href="https://huntme.partners/ru/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://huntme.partners/ru/wp-json/wp/v2/posts/6485" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://huntme.partners/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://huntme.partners/ru/?p=6485' />
+<meta name="generator" content="WPML ver:5.4.2 stt:1,42,45,2;" />
+<meta name="generator" content="Site Kit by Google 1.193.0" /><meta name="yandex-verification" content="d2b25b6394368960" />
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(97969781, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/97969781" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<link rel="pingback" href="https://huntme.partners/xmlrpc.php"><link rel="icon" href="https://huntme.partners/wp-content/uploads/2024/05/Лого_-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://huntme.partners/wp-content/uploads/2024/05/Лого_-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://huntme.partners/wp-content/uploads/2024/05/Лого_-300x300.png" />
+<meta name="msapplication-TileImage" content="https://huntme.partners/wp-content/uploads/2024/05/Лого_-300x300.png" />
+<style id="wp-custom-css">
+@media screen and (max-width: 768px) {
+	.header_nav_ul li {padding: 0}
+	.header_nav_ul li a {
+    	font-size: 16px;
+        line-height: 19px;
+        display: block;
+        text-align: center;
+        margin-bottom: 8px;
+        padding: 12px 16px;
+        color: #131419;
+        background-color: #F2F3F5;
+        border-radius: 12px;
+    }
+}
+</style>
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:var(--wp--style--block-background-padding,1.25em 2.375em)}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://huntme.partners/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{color:inherit;display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports (mask-image:none) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;mask-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50'/%3E%3C/svg%3E");mask-mode:alpha;mask-position:center;mask-repeat:no-repeat;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container:has(img:hover) button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{cursor:default;height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(calc(-50% + var(--wp--lightbox-drag-offset, 0px)),-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay .lightbox-thumbnail-container{--wp--lightbox-image-width:var(--wp--lightbox-thumbnail-width);--wp--lightbox-image-height:var(--wp--lightbox-thumbnail-height)}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{clip-path:var(--wp--lightbox-initial-clip);transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{clip-path:inset(0);transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{clip-path:inset(0);transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{clip-path:var(--wp--lightbox-initial-clip);transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://huntme.partners/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://huntme.partners/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-table-inline-css">
+.wp-block-table{overflow-x:auto}.wp-block-table table{border-collapse:collapse;width:100%}.wp-block-table thead{border-bottom:3px solid}.wp-block-table tfoot{border-top:3px solid}.wp-block-table td,.wp-block-table th{border:1px solid;padding:.5em}.wp-block-table .has-fixed-layout{table-layout:fixed;width:100%}.wp-block-table .has-fixed-layout td,.wp-block-table .has-fixed-layout th{overflow-wrap:anywhere;word-break:normal}.wp-block-table.aligncenter,.wp-block-table.alignleft,.wp-block-table.alignright{display:table;width:auto}.wp-block-table.aligncenter td,.wp-block-table.aligncenter th,.wp-block-table.alignleft td,.wp-block-table.alignleft th,.wp-block-table.alignright td,.wp-block-table.alignright th{overflow-wrap:anywhere;word-break:normal}.wp-block-table .has-subtle-light-gray-background-color{background-color:#f3f4f5}.wp-block-table .has-subtle-pale-green-background-color{background-color:#e9fbe5}.wp-block-table .has-subtle-pale-blue-background-color{background-color:#e7f5fe}.wp-block-table .has-subtle-pale-pink-background-color{background-color:#fcf0ef}.wp-block-table.is-style-stripes{background-color:transparent;border-collapse:inherit;border-spacing:0}.wp-block-table.is-style-stripes tbody tr:nth-child(odd){background-color:#f0f0f0}.wp-block-table.is-style-stripes.has-subtle-light-gray-background-color tbody tr:nth-child(odd){background-color:#f3f4f5}.wp-block-table.is-style-stripes.has-subtle-pale-green-background-color tbody tr:nth-child(odd){background-color:#e9fbe5}.wp-block-table.is-style-stripes.has-subtle-pale-blue-background-color tbody tr:nth-child(odd){background-color:#e7f5fe}.wp-block-table.is-style-stripes.has-subtle-pale-pink-background-color tbody tr:nth-child(odd){background-color:#fcf0ef}.wp-block-table.is-style-stripes td,.wp-block-table.is-style-stripes th{border-color:transparent}.wp-block-table.is-style-stripes{border-bottom:1px solid #f0f0f0}.wp-block-table .has-border-color td,.wp-block-table .has-border-color th,.wp-block-table .has-border-color tr,.wp-block-table .has-border-color>*{border-color:inherit}.wp-block-table table[style*=border-top-color] tr:first-child,.wp-block-table table[style*=border-top-color] tr:first-child td,.wp-block-table table[style*=border-top-color] tr:first-child th,.wp-block-table table[style*=border-top-color]>*,.wp-block-table table[style*=border-top-color]>* td,.wp-block-table table[style*=border-top-color]>* th{border-top-color:inherit}.wp-block-table table[style*=border-top-color] tr:not(:first-child){border-top-color:currentColor}.wp-block-table table[style*=border-right-color] td:last-child,.wp-block-table table[style*=border-right-color] th,.wp-block-table table[style*=border-right-color] tr,.wp-block-table table[style*=border-right-color]>*{border-right-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:last-child,.wp-block-table table[style*=border-bottom-color] tr:last-child td,.wp-block-table table[style*=border-bottom-color] tr:last-child th,.wp-block-table table[style*=border-bottom-color]>*,.wp-block-table table[style*=border-bottom-color]>* td,.wp-block-table table[style*=border-bottom-color]>* th{border-bottom-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:not(:last-child){border-bottom-color:currentColor}.wp-block-table table[style*=border-left-color] td:first-child,.wp-block-table table[style*=border-left-color] th,.wp-block-table table[style*=border-left-color] tr,.wp-block-table table[style*=border-left-color]>*{border-left-color:inherit}.wp-block-table table[style*=border-style] td,.wp-block-table table[style*=border-style] th,.wp-block-table table[style*=border-style] tr,.wp-block-table table[style*=border-style]>*{border-style:inherit}.wp-block-table table[style*=border-width] td,.wp-block-table table[style*=border-width] th,.wp-block-table table[style*=border-width] tr,.wp-block-table table[style*=border-width]>*{border-style:inherit;border-width:inherit}
+/*# sourceURL=https://huntme.partners/wp-includes/blocks/table/style.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+</head>
+<body class="wp-singular post-template-default single single-post postid-6485 single-format-standard wp-custom-logo wp-theme-hunt hm3-page js-sticky-dock dark" data-hm-page="dyn-article">
+<a class="skip" href="#main">К содержанию</a>
+<header class="hdr" id="hdr"><a class="hdr__logo" href="/ru/" aria-label="HUNT ME, главная"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2085%2024'%3E%3C/svg%3E" alt="HUNT ME" width="85" height="24" data-lazy-src="https://huntme.partners/wp-content/themes/hunt/images/hm3/logo-light.svg"><noscript><img src="https://huntme.partners/wp-content/themes/hunt/images/hm3/logo-light.svg" alt="HUNT ME" width="85" height="24"></noscript></a><nav aria-label="Основное меню"><a href="/ru/offers/">Офферы</a><a href="/ru/how-it-works/">Как это работает</a><a href="/ru/payouts/">Выплаты</a><a href="/ru/blog/">Блог</a><a href="/ru/stock/">Бонусы</a><a href="/ru/faq/">FAQ</a></nav><div class="hdr__end"><details class="hm3-lg"><summary>RU <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></summary><div><a href="/">English</a><a href="/es/">Español</a><a href="/pt-br/">Português</a></div></details><a class="header__log-in" href="https://huntmecrm.com/login">Вход</a><a class="btn btn--sm header__registration" href="https://huntmecrm.com/register">Регистрация</a><button class="burger" type="button" aria-label="Меню" aria-expanded="false"><i></i><i></i></button></div></header>
+<div class="mt-mobile"><a href="/ru/offers/">Офферы</a><a href="/ru/how-it-works/">Как это работает</a><a href="/ru/payouts/">Выплаты</a><a href="/ru/blog/">Блог</a><a href="/ru/stock/">Бонусы</a><a href="/ru/faq/">FAQ</a><a class="btn header__registration" href="https://huntmecrm.com/register" style="margin-top:20px">Регистрация</a><div><a class="header__log-in" href="https://huntmecrm.com/login">Вход</a><a href="/">English</a><a href="/es/">Español</a><a href="/pt-br/">Português</a></div></div>
+<main id="main">
+<div class="reading-progress" id="rp"><i></i></div><div class="lt"><article class="ar"><header class="ar__t"><nav class="bc" aria-label="Навигация"><a href="/ru/">Главная</a><span>/</span><a href="https://huntme.partners/ru/blog/">Блог</a><span>/</span><a href="https://huntme.partners/ru/blog/offtop/">Офтоп</a></nav><h1 class="ar__h d">Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика</h1><p class="ar__m">11 мин чтения · 30.11.2026 · 63 просмотров</p></header><div class="ar__c"><img width="1666" height="944" src="https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd.png" class="attachment-full size-full" alt="Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у заказчика" loading="eager" fetchpriority="high" data-no-lazy="1" sizes="(max-width: 767px) calc(100vw - 40px), 1100px" decoding="async" srcset="https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd.png 1666w, https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd-300x170.png 300w, https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd-768x435.png 768w, https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd-1024x580.png 1024w, https://huntme.partners/wp-content/uploads/2026/11/06dd02200ea1c6e80dbd5d8d03ce72dd-1536x870.png 1536w" /></div><div class="ar__g"><details class="toc" open><summary>Содержание</summary><ol><li><a href="#toc-1">Что такое заявка на подбор персонала и зачем нужен бриф</a></li><li><a href="#toc-2">Какие вопросы задать заказчику перед началом подбора</a></li><li><a href="#toc-3">1. Зачем открыли вакансию?</a></li><li><a href="#toc-4">2. Что сотрудник будет делать регулярно?</a></li><li><a href="#toc-5">3. Что человек должен уметь на входе?</a></li><li><a href="#toc-6">4. Как проверим обязательные требования?</a></li><li><a href="#toc-7">5. Какие условия можно сообщать кандидатам?</a></li><li><a href="#toc-8">6. Как будет проходить отбор?</a></li><li><a href="#toc-9">7. В каком виде передавать профили?</a></li><li><a href="#toc-10">8. Когда вернёмся к обсуждению требований?</a></li><li><a href="#toc-11">Шаблон заявки на подбор персонала</a></li><li><a href="#toc-12">Заявка на подбор персонала: образец заполнения</a></li><li><a href="#toc-13">Что изменилось после разговора с заказчиком</a></li><li><a href="#toc-14">Как согласовать бриф и понять, что поиск можно начинать</a></li><li><a href="#toc-15">Если заказчик поменял требования после запуска</a></li><li><a href="#toc-16">Как использовать тот же подход в партнёрском рекрутинге</a></li><li><a href="#toc-17">FAQ</a></li><li><a href="#toc-18">Что обязательно указывать в заявке на подбор персонала?</a></li><li><a href="#toc-19">Кто заполняет бриф — рекрутер или заказчик?</a></li><li><a href="#toc-20">Чем бриф отличается от текста вакансии?</a></li><li><a href="#toc-21">Что означает «снять заявку на подбор»?</a></li><li><a href="#toc-22">Что делать, если заказчик сам пока не знает, кого ищет?</a></li><li><a href="#toc-23">Как согласовать обязательные и желательные требования?</a></li><li><a href="#toc-24">Можно ли начать поиск, если часть условий ещё обсуждается?</a></li><li><a href="#toc-25">Что делать, если заказчик поменял требования после первых откликов?</a></li></ol></details><div class="ar__b rd-b article_border">
+<p class="wp-block-paragraph">Заказчик просит найти опытного оператора, а после получения первых резюме выясняется, что ему нужен человек с совершенно другими навыками. Чтобы не тратить время на такой поиск, стоит начать с заявки на подбор персонала и превратить её в согласованный бриф на подбор персонала. В статье расскажем, какие вопросы задать заказчику, как оформить договорённости и что делать, если требования изменятся уже в процессе работы.</p>
+
+
+
+<h2 class="wp-block-heading" id="toc-1"><strong>Что такое заявка на подбор персонала и зачем нужен бриф</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Заявка на подбор персонала — это запрос на поиск сотрудника. Иногда заказчик присылает подробный документ, иногда ограничивается названием должности и несколькими пожеланиями в мессенджере. Бриф появляется после обсуждения: в нём рекрутер фиксирует рабочие вводные, по которым будет искать и оценивать людей. Названия этих документов в разных компаниях могут отличаться, а иногда оба объединяют в одну форму.</p><div class="ar-next"><p class="ar-next__h">Хочешь начать без опыта?</p><p class="ar-next__t">Начни со стрим-моделей: ищешь людей по готовым скриптам, а собеседование и обучение берут на себя продюсерские компании.</p><div class="ar-next__l"><a href="/ru/offers/stream-models/" data-ga-offer="stream">Условия оффера <span aria-hidden="true">→</span></a><a href="/ru/offers/" data-ga-offer="all">Все офферы</a></div></div>
+
+
+
+<p class="wp-block-paragraph">Текст вакансии — уже материал для соискателей. В него попадут обязанности, требования и условия работы, но не обязательно внутренние договорённости о том, кто рассматривает резюме и когда руководитель даёт обратную связь.</p>
+
+
+
+<p class="wp-block-paragraph">Возьмём запрос «нужен опытный оператор». Оператор может принимать звонки, обрабатывать заказы или консультировать покупателей в чате. Даже если рекрутер найдёт десятки людей с подходящим названием должности в резюме, без понимания задач ему будет сложно выбрать нужных. Хороший бриф помогает выяснить, какие именно обращения предстоит обрабатывать, в какие часы и по каким признакам руководитель будет оценивать будущего сотрудника.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="537" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20537%201024'%3E%3C/svg%3E" alt="" class="wp-image-6490" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-537x1024.jpg 537w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-157x300.jpg 157w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46.jpg 671w" data-lazy-sizes="(max-width: 537px) 100vw, 537px" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-537x1024.jpg" /><noscript><img decoding="async" width="537" height="1024" src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-537x1024.jpg" alt="" class="wp-image-6490" srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-537x1024.jpg 537w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46-157x300.jpg 157w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-26-46.jpg 671w" sizes="(max-width: 537px) 100vw, 537px" /></noscript><figcaption class="wp-element-caption">Пример поиска людей по офферу HUNT ME «Онлайн-модели».</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading" id="toc-2"><strong>Какие вопросы задать заказчику перед началом подбора</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Снятие заявки на подбор персонала — это разговор, в ходе которого первоначальный запрос превращается в конкретную задачу. Не обязательно зачитывать заказчику длинную анкету: гораздо продуктивнее двигаться от причины найма к повседневной работе сотрудника, а затем обсуждать отбор.</p><div class="hunt-cta-inline"><p class="hunt-cta-inline__text">Умеешь находить людей? Тебе за это заплатят</p><p class="hunt-cta-inline__sub">Находишь кандидата, остальное берут на себя продюсерские компании и агентства. Выплаты в USDT каждый понедельник.</p><button type="button" class="hunt-cta-inline__btn registration__event" data-modal="1" data-offer="blog">Начать бесплатно <span aria-hidden="true">→</span></button></div>
+
+
+
+<h3 class="wp-block-heading" id="toc-3"><strong>1. Зачем открыли вакансию?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Кого должен заменить или разгрузить новый сотрудник? Возможно, компания расширяет команду, а возможно, руководитель хочет передать одному человеку обязанности, которые сейчас распределены между несколькими коллегами. Во втором случае полезно узнать, какие задачи останутся у действующих сотрудников. Так в профиль не попадут лишние требования.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-4"><strong>2. Что сотрудник будет делать регулярно?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Попросите описать две-три ситуации из обычного рабочего дня. Например, покупатель пишет, что доставка задерживается: сотрудник открывает карточку заказа, выясняет статус и сообщает клиенту, что будет дальше. Такой рассказ даёт для поиска гораздо больше, чем формулировка «работа с клиентами».</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-5"><strong>3. Что человек должен уметь на входе?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Разделите навыки, без которых сотрудник не сможет приступить к работе, и те, которым его готовы обучить. Если компания использует собственную систему учёта, необязательно искать человека, который уже работал именно в ней. Возможно, руководителю достаточно уверенного пользователя аналогичных программ.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-6"><strong>4. Как проверим обязательные требования?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Представьте, что заказчик настаивает на двух годах опыта в интернет-магазине. Спросите, какую задачу человек с таким стажем должен решать самостоятельно. Если речь о проверке статуса заказа и понятном ответе покупателю, с ней может справиться и бывший сотрудник службы доставки или клиентской поддержки.</p>
+
+
+
+<p class="wp-block-paragraph">Предложите руководителю оценивать этот навык на коротком учебном обращении. Если смежный опыт действительно подходит, внесите его в желательные критерии, а способность разобраться в обращении оставьте обязательной. Если же заказчик объяснит, почему без конкретного отраслевого опыта не обойтись, сохраните ограничение. Важно, чтобы решение было согласовано, а не принято рекрутером за руководителя.</p>
+
+
+
+<p class="wp-block-paragraph">О том, <a href="https://huntme.partners/ru/otbor-kandidatov-pod-offer/">как оценить соответствие кандидата требованиям</a>, мы подробнее рассказывали в отдельном материале.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-7"><strong>5. Какие условия можно сообщать кандидатам?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Обсудите формат работы, график с часовым поясом, оплату и ограничения, способные повлиять на интерес соискателя. Если речь о дистанционной позиции, выясните, из каких регионов можно работать и кто предоставляет оборудование. Для суммы вознаграждения важно понимать, указана ли она до удержаний, есть ли переменная часть и от чего она зависит.</p>
+
+
+
+<p class="wp-block-paragraph">Не все внутренние сведения нужны в объявлении. Но существенные условия нельзя заменять привлекательными догадками. Если руководитель пока не подтвердил возможность гибкого графика, не обещайте его в переписке. Наш материал о том, <a href="https://huntme.partners/ru/kak-obyasnit-kandidatu-format-raboty/">как объяснить кандидату формат работы</a>, поможет подготовить понятное описание.</p><div class="hunt-cta-inline"><p class="hunt-cta-inline__text">Не знаешь, что написать первым? Скрипт уже готов</p><p class="hunt-cta-inline__sub">После регистрации получишь готовые скрипты и личного менеджера. Опыт в наборе людей не нужен.</p><button type="button" class="hunt-cta-inline__btn registration__event" data-modal="1" data-offer="blog">Получить скрипты <span aria-hidden="true">→</span></button></div>
+
+
+
+<h3 class="wp-block-heading" id="toc-8"><strong>6. Как будет проходить отбор?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Кто разговаривает с кандидатом первым, кто проверяет профессиональные навыки и кто принимает окончательное решение? Уточните, нужно ли рекрутеру проводить полноценное интервью или достаточно проверить несколько обязательных условий. Это влияет и на содержание разговора, и на объём работы.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="545" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20545%201024'%3E%3C/svg%3E" alt="" class="wp-image-6494" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-545x1024.jpg 545w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-159x300.jpg 159w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09.jpg 681w" data-lazy-sizes="(max-width: 545px) 100vw, 545px" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-545x1024.jpg" /><noscript><img decoding="async" width="545" height="1024" src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-545x1024.jpg" alt="" class="wp-image-6494" srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-545x1024.jpg 545w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09-159x300.jpg 159w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-27-09.jpg 681w" sizes="(max-width: 545px) 100vw, 545px" /></noscript></figure>
+
+
+
+<h3 class="wp-block-heading" id="toc-9"><strong>7. В каком виде передавать профили?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Одному руководителю достаточно ссылки на резюме и комментария, другому нужны ответы на конкретные вопросы. Договоритесь о едином формате и месте передачи. Например, краткая карточка с релевантным опытом, доступностью по графику и вопросом для следующего этапа позволит руководителю быстро понять, зачем ему предлагают этого человека.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-10"><strong>8. Когда вернёмся к обсуждению требований?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Первые профили полезно использовать для сверки ожиданий. Договоритесь, когда заказчик их рассмотрит, кто объяснит причины отказов и кто вправе изменить критерии. Если руководитель и рекрутер по-разному понимают слово «опытный», лучше обнаружить это на первых нескольких резюме, а не после недели поиска.</p>
+
+
+
+<h2 class="wp-block-heading" id="toc-11"><strong>Шаблон заявки на подбор персонала</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Ниже — рабочий шаблон брифа на подбор персонала, который можно скопировать в документ или таблицу. Заполняйте его по итогам разговора: необязательно превращать каждую ячейку в подробное описание, если для решения достаточно одной точной фразы.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Поле</strong></td><td><strong>Что заполнить</strong></td></tr><tr><td>Вакансия и цель найма</td><td>Должность, количество сотрудников, задача найма</td></tr><tr><td>Основные задачи</td><td>Регулярные действия сотрудника</td></tr><tr><td>Обязательные требования</td><td>Необходимые условия и способ проверки каждого</td></tr><tr><td>Желательные требования</td><td>Полезный опыт, навыки и допустимые смежные варианты</td></tr><tr><td>Условия для кандидата</td><td>Формат, график, часовой пояс, согласованная оплата и существенные ограничения</td></tr><tr><td>Допустимые источники</td><td>Где разрешено искать людей и кто согласует спорное размещение</td></tr><tr><td>Этапы отбора</td><td>Последовательность этапов и ответственный за каждый</td></tr><tr><td>Формат передачи профиля</td><td>Какие сведения передавать и по какому каналу</td></tr><tr><td>Ответственные и обратная связь</td><td>Кто подтверждает требования, оценивает профили и сообщает решение</td></tr><tr><td>Сроки и контрольная точка</td><td>Когда показать первые профили и обсудить результаты</td></tr><tr><td>Открытые вопросы</td><td>Что не подтверждено, кто уточняет и какие действия зависят от ответа</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Особенно внимательно заполняйте требования. Например, вместо «ответственный сотрудник» запишите, что человек должен фиксировать следующий шаг по каждому обращению и передавать нестандартные случаи коллеге. Это уже действия, которые можно проверить. А пожелание найти «своего человека» лучше обсудить отдельно: без конкретных рабочих признаков оно не помогает отбору.</p>
+
+
+
+<p class="wp-block-paragraph">Не заполняйте неизвестные поля предположениями. Пометка «заказчик уточняет» полезнее красивого, но недостоверного описания. Если решение по полю влияет на публикацию вакансии, обозначьте это прямо.</p>
+
+
+
+<h2 class="wp-block-heading" id="toc-12"><strong>Заявка на подбор персонала: образец заполнения</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Рассмотрим, как может выглядеть заявка на подбор сотрудника интернет-магазина. Менеджеры компании тратят часть дня на ручную проверку доставок и ответы покупателям. Руководитель хочет передать эту работу одному координатору заказов. Все условия и суммы ниже условные: это учебный пример, а не действующая вакансия или рыночный ориентир.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Поле</strong></td><td><strong>Пример заполнения</strong></td></tr><tr><td>Вакансия и цель найма</td><td>Один координатор заказов. Ведёт обращения по текущим заказам и сообщает покупателям статус доставки</td></tr><tr><td>Основные задачи</td><td>Проверить заказ в системе, ответить в чате, передать нестандартный случай ответственному и зафиксировать следующий шаг</td></tr><tr><td>Обязательные требования</td><td>Работа по будням с 10:00 до 19:00 по Москве. Умение понятно объяснить статус заказа письменно; проверяется на учебном обращении</td></tr><tr><td>Желательные требования</td><td>Опыт в интернет-магазине, логистике или клиентском сервисе. Смежный опыт оценивается по тому же критерию</td></tr><tr><td>Условия для кандидата</td><td>Удалённая работа. Условная фиксированная оплата — 70 000 ₽ в месяц до удержаний. Рабочие доступы предоставляются после выхода</td></tr><tr><td>Допустимые источники</td><td>Площадки с резюме и профильные сообщества, правила которых разрешают размещать вакансии</td></tr><tr><td>Этапы отбора</td><td>Рекрутер уточняет график и интерес. Руководитель рассматривает профиль и проводит следующий этап</td></tr><tr><td>Формат передачи профиля</td><td>Краткое описание релевантного опыта, доступность по графику и вопрос для следующего этапа. Канал передачи согласуется до отправки профилей</td></tr><tr><td>Ответственные и обратная связь</td><td>Руководитель подтверждает требования и сообщает решение по профилям. Рекрутер фиксирует следующий шаг</td></tr><tr><td>Сроки и контрольная точка</td><td>После первых трёх профилей команда сверяет применение критериев. Дату первой передачи согласуют перед запуском</td></tr><tr><td>Открытые вопросы</td><td>Заказчик уточняет порядок выдачи оборудования. До публикации нужно подтвердить, требуется ли собственный компьютер. Канал передачи и дату первой передачи также предстоит согласовать</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading" id="toc-13"><strong>Что изменилось после разговора с заказчиком</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Изначально руководитель хотел видеть только людей с опытом работы в интернет-магазине. После обсуждения выяснилось, что ему важнее способность сотрудника разобраться в ситуации с заказом и понятно ответить покупателю. Поэтому опыт в логистике или клиентском сервисе тоже стал подходящим.</p>
+
+
+
+<p class="wp-block-paragraph">Посмотрим, как это влияет на реальные решения. Если в резюме специалиста службы доставки указано, что он консультировал клиентов по задержкам отправлений, рекрутер может рассмотреть его профиль, даже если человек никогда не работал непосредственно в магазине. Но наличие релевантного опыта не отменяет обязательного графика: кандидат, доступный только после 19:00, для этой вакансии не подходит.</p>
+
+
+
+<p class="wp-block-paragraph">Руководитель сможет проверить письменную коммуникацию на учебной ситуации. Например, покупатель спрашивает о задержке, а в карточке заказа указано, что новая дата доставки пока неизвестна. От кандидата ожидается понятный ответ без выдуманной даты и с объяснением дальнейшего действия. Конкретный порядок проверки и оценку результата определяет руководитель на своём этапе отбора.</p>
+
+
+
+<p class="wp-block-paragraph">Так бриф влияет не только на поисковые запросы, но и на решения по найденным людям. При этом открытый вопрос об оборудовании не мешает изучать рынок: можно посмотреть резюме специалистов поддержки и логистики. А вот публиковать объявление и приглашать людей, не зная, нужен ли собственный компьютер, преждевременно — это условие может повлиять на их решение.</p>
+
+
+
+<h2 class="wp-block-heading" id="toc-14"><strong>Как согласовать бриф и понять, что поиск можно начинать</strong></h2>
+
+
+
+<p class="wp-block-paragraph">После созвона отправьте заказчику заполненный документ. Лучше попросить подтвердить конкретные вводные, чем ограничиваться сообщением «посмотрите, всё ли нормально». Например, отдельно выделите график, допуск смежного опыта и распределение этапов отбора. Если в документе остались вопросы, укажите, кто и что должен уточнить.</p>
+
+
+
+<p class="wp-block-paragraph">Удобно разделить запуск на три состояния. Первое — можно изучать рынок: смотреть, какие специалисты встречаются в резюме и как называют свою работу. Второе — можно публиковать вакансию и начинать контакт, когда подтверждены существенные условия для кандидатов. Третье — можно передавать профили, когда согласованы канал, состав сведений и ответственный за решение. Необязательно ждать ответа на каждую второстепенную деталь, если она не влияет на текущий этап.</p>
+
+
+
+<p class="wp-block-paragraph">Для нашего координатора заказов перед публикацией нужно выяснить требования к оборудованию. Перед передачей профилей — договориться о канале и дате первой подборки. После первых трёх профилей руководитель и рекрутер смогут проверить, одинаково ли они оценивают смежный опыт и письменную коммуникацию.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="517" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20517%201024'%3E%3C/svg%3E" alt="" class="wp-image-6498" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-517x1024.jpg 517w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-151x300.jpg 151w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39.jpg 646w" data-lazy-sizes="(max-width: 517px) 100vw, 517px" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-517x1024.jpg" /><noscript><img decoding="async" width="517" height="1024" src="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-517x1024.jpg" alt="" class="wp-image-6498" srcset="https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-517x1024.jpg 517w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39-151x300.jpg 151w, https://huntme.partners/wp-content/uploads/2026/11/photo_2026-11-30_21-29-39.jpg 646w" sizes="(max-width: 517px) 100vw, 517px" /></noscript></figure>
+
+
+
+<h3 class="wp-block-heading" id="toc-15"><strong>Если заказчик поменял требования после запуска</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Допустим, после начала поиска руководитель сообщает, что координатор теперь должен работать с 12:00 до 21:00 по Москве вместо 10:00–19:00. Простого исправления строки в таблице недостаточно: часть людей уже могла согласиться на прежний график.</p>
+
+
+
+<p class="wp-block-paragraph">Зафиксируйте изменение и подтверждение руководителя, обновите бриф и объявление, затем свяжитесь с кандидатами, которых затрагивает новый график. Не считайте их автоматически согласившимися. Если профиль уже передан, сообщите руководителю, что доступность человека необходимо проверить повторно. В карточках отметьте, с какого момента применяется новое условие.</p>
+
+
+
+<p class="wp-block-paragraph">Тот же порядок подходит для других изменений: что поменялось, кто подтвердил, кого это затрагивает и какое действие требуется дальше. Если руководитель отказывает по причине, которой не было в брифе, сначала выясните, стало ли это новым обязательным критерием или речь только о конкретном кандидате. Иначе единичное замечание может неоправданно сузить весь последующий поиск.</p>
+
+
+
+<h2 class="wp-block-heading" id="toc-16"><strong>Как использовать тот же подход в партнёрском рекрутинге</strong></h2>
+
+
+
+<p class="wp-block-paragraph">В HUNT ME партнёры привлекают совершеннолетних кандидатов в направления индустрии 18+. Вместо составления вакансии с внешним заказчиком партнёр изучает карточку выбранного направления и официальные правила: кто подходит, какие условия можно сообщать, как разрешено искать людей, куда передавать заявку и за какое подтверждённое событие начисляется вознаграждение. Неясные детали стоит обсудить с менеджером; пригодятся рекомендации о том, <a href="https://huntme.partners/ru/kak-podgotovitsya-k-razgovoru-s-affiliate-menedzherom-kakie-tsifry-sobrat-i-o-chem-dogovarivatsya/">как подготовиться к разговору с affiliate-менеджером</a>. Если вам интересен такой формат, изучите, <a href="https://huntme.partners/ru/how-it-works/">как устроена работа партнёра HUNT ME</a>, и выберите направление для знакомства.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://huntme.partners/ru/how-it-works/">Посмотреть условия партнёрства</a></p>
+
+
+
+<h2 class="wp-block-heading" id="toc-17"><strong>FAQ</strong></h2>
+
+
+
+<h3 class="wp-block-heading" id="toc-18"><strong>Что обязательно указывать в заявке на подбор персонала?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Для поиска необходимы задачи сотрудника, проверяемые требования и существенные условия работы. Для организации отбора дополнительно нужны ответственные, порядок передачи профилей и контрольная точка. Остальные поля можно адаптировать под сложность вакансии.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-19"><strong>Кто заполняет бриф — рекрутер или заказчик?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Заказчик предоставляет исходные сведения и подтверждает решения, а рекрутер может вести разговор и оформлять документ. Если у компании уже есть заполненная форма, используйте её как основу и уточните только недостающие детали.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-20"><strong>Чем бриф отличается от текста вакансии?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Бриф предназначен для участников подбора и содержит в том числе внутренние договорённости. Например, имя ответственного за оценку резюме и срок обратной связи не обязательно публиковать в объявлении для соискателей.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-21"><strong>Что означает «снять заявку на подбор»?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Это значит обсудить запрос с заказчиком и получить согласованные вводные для поиска. Результатом может быть заполненный бриф, подтверждённый в переписке или в рабочей системе.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-22"><strong>Что делать, если заказчик сам пока не знает, кого ищет?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Попросите описать проблему, которую должен решить новый сотрудник, и привести несколько типичных рабочих ситуаций. Если даже после этого роль остаётся неясной, согласуйте предварительное изучение рынка, не выдавая гипотезы за утверждённые требования.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-23"><strong>Как согласовать обязательные и желательные требования?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Для спорного навыка задайте вопрос: сможет ли человек выполнять основные обязанности без него и готова ли компания обучить этому после выхода? Ответ поможет определить, является ли отсутствие навыка основанием для отказа или лишь поводом для дополнительной оценки.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-24"><strong>Можно ли начать поиск, если часть условий ещё обсуждается?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Изучать рынок можно: например, посмотреть резюме координаторов заказов, пока компания уточняет оборудование. Для публикации и контакта с людьми сначала подтвердите условия, которые способны повлиять на их интерес к вакансии.</p>
+
+
+
+<h3 class="wp-block-heading" id="toc-25"><strong>Что делать, если заказчик поменял требования после первых откликов?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Согласуйте новую версию брифа и пересмотрите затронутые профили. Кандидатам, с которыми уже общались, сообщите об изменениях, если они касаются их условий работы; ранее полученное согласие не распространяется автоматически на новые условия.</p>
+<div class="shr"><span>Поделиться:</span><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F&#038;text=%D0%91%D1%80%D0%B8%D1%84+%D0%BD%D0%B0+%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%3A+%D1%87%D1%82%D0%BE+%D1%80%D0%B5%D0%BA%D1%80%D1%83%D1%82%D0%B5%D1%80%D1%83-%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D1%83+%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C+%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%B0" target="_blank" rel="noopener">X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/?text=%D0%91%D1%80%D0%B8%D1%84+%D0%BD%D0%B0+%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%3A+%D1%87%D1%82%D0%BE+%D1%80%D0%B5%D0%BA%D1%80%D1%83%D1%82%D0%B5%D1%80%D1%83-%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D1%83+%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C+%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%B0%20https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F" target="_blank" rel="noopener">WhatsApp</a><a href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F&#038;description=%D0%91%D1%80%D0%B8%D1%84+%D0%BD%D0%B0+%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%3A+%D1%87%D1%82%D0%BE+%D1%80%D0%B5%D0%BA%D1%80%D1%83%D1%82%D0%B5%D1%80%D1%83-%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D1%83+%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C+%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%B0" target="_blank" rel="noopener">Pinterest</a><a href="https://t.me/share/url?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F&#038;text=%D0%91%D1%80%D0%B8%D1%84+%D0%BD%D0%B0+%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%3A+%D1%87%D1%82%D0%BE+%D1%80%D0%B5%D0%BA%D1%80%D1%83%D1%82%D0%B5%D1%80%D1%83-%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D1%83+%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C+%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%B0" target="_blank" rel="noopener">Telegram</a><a href="https://vk.com/share.php?url=https%3A%2F%2Fhuntme.partners%2Fru%2Fbrif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika%2F&#038;title=%D0%91%D1%80%D0%B8%D1%84+%D0%BD%D0%B0+%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%3A+%D1%87%D1%82%D0%BE+%D1%80%D0%B5%D0%BA%D1%80%D1%83%D1%82%D0%B5%D1%80%D1%83-%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D1%83+%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C+%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%B0" target="_blank" rel="noopener">VK</a><button class="sh" type="button" data-copy-url>Скопировать ссылку</button></div><div class="article__cta"><h3>Дальше только практика</h3><p class="article__cta-sub">Ты уже знаешь, как это работает. Регистрация займёт пару минут и ничего не стоит.</p><div class="article__cta-benefits"><div class="article__cta-benefit"><span>Готовые скрипты под каждый оффер</span></div><div class="article__cta-benefit"><span>Менеджер напишет в Telegram в течение 12 часов</span></div><div class="article__cta-benefit"><span>USDT каждый понедельник, выплату можно проверить в блокчейне</span></div></div><button type="button" class="article__cta-btn registration__event" data-modal="1" data-offer="blog">Начать бесплатно <span aria-hidden="true">→</span></button><a class="article__cta-more" href="/ru/offers/" data-ga-offer="end">Сначала посмотреть офферы</a><p class="article__cta-note">Без вложений. Кандидаты только от 18 лет.</p></div><nav class="pn" aria-label="Другие статьи"><a href="https://huntme.partners/ru/testovoe-zadanie-dlya-rekrutera-bez-opyta-primer-i-razbor/"><small>Назад</small>Тестовое задание для рекрутера без опыта: пример и разбор</a><a href="https://huntme.partners/ru/kak-zapustit-platnuyu-podpisku-na-zakrytyj-telegram-kanal/"><small>Дальше</small>Как запустить платную подписку на закрытый Telegram-канал</a></nav></div></div></article><section class="s" style="padding-top:0"><h2 class="s__h d">Читайте по теме</h2><div class="grid s__b"><a class="bc-c blog_block" href="https://huntme.partners/ru/testovoe-zadanie-dlya-rekrutera-bez-opyta-primer-i-razbor/"><span class="bc-c__i"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20336'%3E%3C/svg%3E" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93.webp 1920w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1024x538.webp 1024w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1536x806.webp 1536w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-768x403.webp 768w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-300x158.webp 300w" data-lazy-sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Тестовое задание для рекрутера без опыта: пример и разбор" width="640" height="336" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1024x538.webp"><noscript><img src="https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1024x538.webp" srcset="https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93.webp 1920w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1024x538.webp 1024w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-1536x806.webp 1536w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-768x403.webp 768w, https://huntme.partners/wp-content/uploads/2026/11/fb56920a5c0c8870efb98120ffffad93-300x158.webp 300w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Тестовое задание для рекрутера без опыта: пример и разбор" width="640" height="336" loading="lazy"></noscript></span><span class="bc-c__b"><span class="bc-c__m">Офтоп</span><h3>Тестовое задание для рекрутера без опыта: пример и разбор</h3><span class="bc-c__f"><span class="bc-c__m">30.11.2026 · 12 мин · 39 просмотров</span><span class="bc-c__go">Читать статью <i aria-hidden="true">→</i></span></span></span></a><a class="bc-c blog_block" href="https://huntme.partners/ru/udalyonnaya-rabota-bez-opyta-s-chego-nachat/"><span class="bc-c__i"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20427'%3E%3C/svg%3E" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800.jpg 1920w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1536x1024.jpg 1536w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1024x683.jpg 1024w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-300x200.jpg 300w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-768x512.jpg 768w" data-lazy-sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Удалённая работа без опыта: с чего начать" width="640" height="427" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1024x683.jpg"><noscript><img src="https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1024x683.jpg" srcset="https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800.jpg 1920w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1536x1024.jpg 1536w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-1024x683.jpg 1024w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-300x200.jpg 300w, https://huntme.partners/wp-content/uploads/2026/11/4_remote_working-scenes_52683-55310Image_by_pikisuperstar_on_Freepik_1200x800-768x512.jpg 768w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Удалённая работа без опыта: с чего начать" width="640" height="427" loading="lazy"></noscript></span><span class="bc-c__b"><span class="bc-c__m">Офтоп</span><h3>Удалённая работа без опыта: с чего начать</h3><span class="bc-c__f"><span class="bc-c__m">28.11.2026 · 12 мин · 57 просмотров</span><span class="bc-c__go">Читать статью <i aria-hidden="true">→</i></span></span></span></a><a class="bc-c blog_block" href="https://huntme.partners/ru/zarabotok-v-internete-s-telefona-realnye-sposoby-bez-vlozhenij/"><span class="bc-c__i"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20352'%3E%3C/svg%3E" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3.jpg 2000w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-300x165.jpg 300w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1536x845.jpg 1536w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-767x422.jpg 767w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1024x563.jpg 1024w" data-lazy-sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Заработок в интернете с телефона: реальные способы без вложений" width="640" height="352" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1024x563.jpg"><noscript><img src="https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1024x563.jpg" srcset="https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3.jpg 2000w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-300x165.jpg 300w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1536x845.jpg 1536w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-767x422.jpg 767w, https://huntme.partners/wp-content/uploads/2026/11/affa74c8-f099-40e1-9c9a-7b5efac5c1f3-1024x563.jpg 1024w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Заработок в интернете с телефона: реальные способы без вложений" width="640" height="352" loading="lazy"></noscript></span><span class="bc-c__b"><span class="bc-c__m">Офтоп</span><h3>Заработок в интернете с телефона: реальные способы без вложений</h3><span class="bc-c__f"><span class="bc-c__m">28.11.2026 · 11 мин · 85 просмотров</span><span class="bc-c__go">Читать статью <i aria-hidden="true">→</i></span></span></span></a><a class="bc-c blog_block" href="https://huntme.partners/ru/rekruter-frilanser-kto-eto-gde-brat-zakazy-i-kak-poluchat-oplatu-za-kandidata/"><span class="bc-c__i"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3C/svg%3E" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789.png 1672w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-300x169.png 300w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-768x432.png 768w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1024x576.png 1024w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1536x864.png 1536w" data-lazy-sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Рекрутер-фрилансер: кто это, где брать заказы и как получать оплату за кандидата" width="640" height="360" data-lazy-src="https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1024x576.png"><noscript><img src="https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1024x576.png" srcset="https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789.png 1672w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-300x169.png 300w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-768x432.png 768w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1024x576.png 1024w, https://huntme.partners/wp-content/uploads/2026/11/48d2126e151800581ac2ede6cc45b789-1536x864.png 1536w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Рекрутер-фрилансер: кто это, где брать заказы и как получать оплату за кандидата" width="640" height="360" loading="lazy"></noscript></span><span class="bc-c__b"><span class="bc-c__m">Офтоп</span><h3>Рекрутер-фрилансер: кто это, где брать заказы и как получать оплату за кандидата</h3><span class="bc-c__f"><span class="bc-c__m">27.11.2026 · 10 мин · 72 просмотров</span><span class="bc-c__go">Читать статью <i aria-hidden="true">→</i></span></span></span></a><a class="bc-c blog_block" href="https://huntme.partners/ru/mimika-i-zhesty-modeli/"><span class="bc-c__i"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20427'%3E%3C/svg%3E" data-lazy-srcset="https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184.jpg 1920w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-300x200.jpg 300w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1024x683.jpg 1024w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-768x512.jpg 768w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1536x1024.jpg 1536w" data-lazy-sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Роль мимики и жестов в создании привлекательного образа" width="640" height="427" data-lazy-src="https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1024x683.jpg"><noscript><img src="https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1024x683.jpg" srcset="https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184.jpg 1920w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-300x200.jpg 300w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1024x683.jpg 1024w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-768x512.jpg 768w, https://huntme.partners/wp-content/uploads/2025/05/filmz.ru_f_203184-1536x1024.jpg 1536w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:1180px) 50vw, 34vw" alt="Роль мимики и жестов в создании привлекательного образа" width="640" height="427" loading="lazy"></noscript></span><span class="bc-c__b"><span class="bc-c__m">Офтоп</span><h3>Роль мимики и жестов в создании привлекательного образа</h3><span class="bc-c__f"><span class="bc-c__m">11.05.2025 · 3 мин · 875 просмотров</span><span class="bc-c__go">Читать статью <i aria-hidden="true">→</i></span></span></span></a></div></section></div></main>
+<footer class="ftr"><div class="ftr__g"><div><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2092%2026'%3E%3C/svg%3E" alt="HUNT ME" width="92" height="26" data-lazy-src="https://huntme.partners/wp-content/themes/hunt/images/hm3/logo-light.svg"><noscript><img src="https://huntme.partners/wp-content/themes/hunt/images/hm3/logo-light.svg" alt="HUNT ME" width="92" height="26"></noscript><p>Ты находишь людей, остальное берут на себя продюсерские компании и агентства. USDT каждый понедельник.</p></div><div><h4>Офферы</h4><a href="/ru/offers/stream-models/">Стрим-модели</a><a href="/ru/offers/onlyfans-models/">OnlyFans-модели</a><a href="/ru/offers/chat-operators/">Операторы чатов</a><a href="/ru/offers/interviewers/">Интервьюеры</a><a href="/ru/offers/sexters/">Секстеры</a><a href="/ru/offers/referral-program/">Реферальная программа</a><a href="/ru/offers/ambassador-program/">Амбассадорская программа</a></div><div><h4>Сайт</h4><a href="/ru/how-it-works/">Как это работает</a><a href="/ru/payouts/">Выплаты</a><a href="/ru/rules/">Правила</a><a href="/ru/about/">О нас</a><a href="/ru/contact/">Контакты</a><a href="/ru/blog/">Блог</a><a href="/ru/faq/">FAQ</a><a href="/ru/stock/">Бонусы</a></div><div><h4>Связь и документы</h4><a href="https://t.me/huntme_webinar_bot">Telegram</a><a href="https://www.youtube.com/@HUNT_ME">YouTube</a><a href="/ru/politika-konfidentsialnosti/">Конфиденциальность</a><a href="/ru/dogovor-oferty/">Договор оферты</a><a href="/ru/cookie-policy/">Cookie</a><a href="/ru/cookie-policy/" data-hm-consent-open>Настройки cookie</a></div></div><div class="ftr__b">Кандидаты только совершеннолетние, от 18 лет. Суммы на сайте: ставки и примеры, не обещание дохода. Фото: иллюстрации, не реальные партнёры.</div></footer>
+<div class="dock" id="dock"><a class="btn registration__event" href="https://huntmecrm.com/register" data-modal="1" data-offer="blog">Начать бесплатно</a></div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/ru/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hunt/*","/ru/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.article_border img').forEach(function(img) {
+            img.addEventListener('click', function(e) {
+                e.preventDefault();
+                var src = this.dataset.lazySrc || this.src;
+                if (!src || src.indexOf('data:') === 0) src = this.src;
+                var overlay = document.createElement('div');
+                overlay.className = 'hm-lightbox';
+                overlay.innerHTML = '<div class="hm-lightbox-inner"><button class="hm-lightbox-close">&times;</button><img src="' + src + '" alt=""></div>';
+                overlay.addEventListener('click', function(e) {
+                    if (e.target === overlay || e.target.classList.contains('hm-lightbox-close') || e.target.tagName === 'IMG') {
+                        overlay.remove();
+                    }
+                });
+                document.addEventListener('keydown', function handler(e) {
+                    if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', handler); }
+                });
+                document.body.appendChild(overlay);
+            });
+        });
+    });
+    </script>
+        <script>
+    (function(){
+        document.addEventListener('click', function(e) {
+            var trigger = e.target.closest('.hm-lang-switcher__trigger');
+            if (trigger) {
+                e.preventDefault();
+                var switcher = trigger.closest('.hm-lang-switcher');
+                var isOpen = switcher.classList.contains('is-open');
+                // Close all switchers first
+                document.querySelectorAll('.hm-lang-switcher.is-open').forEach(function(el) {
+                    el.classList.remove('is-open');
+                    el.querySelector('.hm-lang-switcher__trigger').setAttribute('aria-expanded', 'false');
+                });
+                // Toggle current
+                if (!isOpen) {
+                    switcher.classList.add('is-open');
+                    trigger.setAttribute('aria-expanded', 'true');
+                }
+                return;
+            }
+            // Click outside — close all
+            if (!e.target.closest('.hm-lang-switcher')) {
+                document.querySelectorAll('.hm-lang-switcher.is-open').forEach(function(el) {
+                    el.classList.remove('is-open');
+                    el.querySelector('.hm-lang-switcher__trigger').setAttribute('aria-expanded', 'false');
+                });
+            }
+        });
+    })();
+    </script>
+    
+<div role="navigation" aria-label="Переключатель языка" class="wpml-ls-statics-footer wpml-ls wpml-ls-legacy-list-horizontal">
+	<ul><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-en wpml-ls-first-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://huntme.partners/" hreflang="en" lang="en" class="wpml-ls-link" aria-label="Переключиться на English (Английский)" title="Переключиться на English (Английский)">
+					                                    <img
+            class="wpml-ls-flag"
+            src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E"
+            alt=""
+           
+            width=18
+            height=12
+    data-lazy-src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg" /><noscript><img
+            class="wpml-ls-flag"
+            src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /></noscript><span class="wpml-ls-native">English</span><span class="wpml-ls-display"><span class="wpml-ls-bracket"> (</span>Английский<span class="wpml-ls-bracket">)</span></span></a>
+			</li><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-pt-br wpml-ls-item-legacy-list-horizontal">
+				<a href="https://huntme.partners/pt-br/" hreflang="pt-br" lang="pt-br" class="wpml-ls-link" aria-label="Переключиться на Português (Португальский, Бразилия)" title="Переключиться на Português (Португальский, Бразилия)">
+					                                    <img
+            class="wpml-ls-flag"
+            src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E"
+            alt=""
+           
+            width=18
+            height=12
+    data-lazy-src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/pt-br.svg" /><noscript><img
+            class="wpml-ls-flag"
+            src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/pt-br.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /></noscript><span class="wpml-ls-native">Português</span><span class="wpml-ls-display"><span class="wpml-ls-bracket"> (</span>Португальский, Бразилия<span class="wpml-ls-bracket">)</span></span></a>
+			</li><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-ru wpml-ls-current-language wpml-ls-item-legacy-list-horizontal">
+				<a href="https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/" hreflang="ru" lang="ru" class="wpml-ls-link" aria-current="page" aria-label="Переключиться на Русский" title="Переключиться на Русский">
+					                                    <img
+            class="wpml-ls-flag"
+            src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E"
+            alt=""
+           
+            width=18
+            height=12
+    data-lazy-src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/ru.svg" /><noscript><img
+            class="wpml-ls-flag"
+            src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/ru.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /></noscript><span class="wpml-ls-native">Русский</span></a>
+			</li><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-es wpml-ls-last-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://huntme.partners/es/" hreflang="es" lang="es" class="wpml-ls-link" aria-label="Переключиться на Español (Испанский)" title="Переключиться на Español (Испанский)">
+					                                    <img
+            class="wpml-ls-flag"
+            src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E"
+            alt=""
+           
+            width=18
+            height=12
+    data-lazy-src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/es.svg" /><noscript><img
+            class="wpml-ls-flag"
+            src="https://huntme.partners/wp-content/plugins/sitepress-multilingual-cms/res/flags/es.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /></noscript><span class="wpml-ls-native">Español</span><span class="wpml-ls-display"><span class="wpml-ls-bracket"> (</span>Испанский<span class="wpml-ls-bracket">)</span></span></a>
+			</li></ul>
+</div>
+<script id="theme-main-js-extra">
+var HM_MAIN = {"url":"https://huntme.partners/wp-admin/admin-ajax.php","nonce":"634021e45b","i18n":{"months":["\u042f\u043d\u0432\u0430\u0440\u044c","\u0424\u0435\u0432\u0440\u0430\u043b\u044c","\u041c\u0430\u0440\u0442","\u0410\u043f\u0440\u0435\u043b\u044c","\u041c\u0430\u0439","\u0418\u044e\u043d\u044c","\u0418\u044e\u043b\u044c","\u0410\u0432\u0433\u0443\u0441\u0442","\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u041e\u043a\u0442\u044f\u0431\u0440\u044c","\u041d\u043e\u044f\u0431\u0440\u044c","\u0414\u0435\u043a\u0430\u0431\u0440\u044c"],"month_short":"\u042f\u043d\u0432","reg_subtitle":"\u0417\u0430\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0437\u0430\u044f\u0432\u043a\u0443 \u2014 \u044d\u0442\u043e \u0437\u0430\u0439\u043c\u0451\u0442 2 \u043c\u0438\u043d\u0443\u0442\u044b.\n\n\u041c\u0435\u043d\u0435\u0434\u0436\u0435\u0440 \u0441\u0432\u044f\u0436\u0435\u0442\u0441\u044f \u0441 \u0432\u0430\u043c\u0438 \u0432 Telegram, \u043f\u0440\u043e\u0432\u0435\u0434\u0451\u0442 \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e\u0435 \u043e\u0431\u0443\u0447\u0435\u043d\u0438\u0435 \u0438 \u043f\u043e\u043c\u043e\u0436\u0435\u0442 \u0441 \u043f\u0435\u0440\u0432\u044b\u043c \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u043e\u043c.","reg_step1_title":"\u041b\u0438\u0447\u043d\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435","reg_step2_title":"\u041a\u043e\u043d\u0442\u0430\u043a\u0442\u043d\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f","reg_step3_title":"\u041a\u043e\u0434 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u044f","reg_step4_title":"\u0417\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u0438\u0435","reg_confirm_title":"\u0412\u0430\u0448\u0430 \u0437\u0430\u044f\u0432\u043a\u0430 \u0443\u0441\u043f\u0435\u0448\u043d\u043e \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0430!","reg_confirm_subtitle":"\u041c\u044b \u043f\u043e\u043b\u0443\u0447\u0438\u043b\u0438 \u0432\u0430\u0448\u0443 \u0437\u0430\u044f\u0432\u043a\u0443 \u0438 \u0441\u043a\u043e\u0440\u043e \u0441\u0432\u044f\u0436\u0435\u043c\u0441\u044f \u0441 \u0432\u0430\u043c\u0438 \u0432 Telegram.","login_title":"\u0412\u043e\u0439\u0442\u0438","login_subtitle":"\u0427\u0442\u043e\u0431\u044b \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u0434\u043e\u0441\u0442\u0443\u043f \u043a \u043b\u0438\u0447\u043d\u043e\u043c\u0443 \u043a\u0430\u0431\u0438\u043d\u0435\u0442\u0443 \u0440\u0435\u0444\u0435\u0440\u0430\u043b\u044c\u043d\u043e\u0439 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u044b HUNT ME, \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043f\u043e\u0447\u0442\u0443 \u0438 \u043f\u0430\u0440\u043e\u043b\u044c, \u0443\u043a\u0430\u0437\u0430\u043d\u043d\u044b\u0435 \u043f\u0440\u0438 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438.","chpass_title":"\u041d\u043e\u0432\u044b\u0439 \u043f\u0430\u0440\u043e\u043b\u044c","chpass_subtitle":"\u041f\u0430\u0440\u043e\u043b\u044c \u0434\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u0437\u0430\u0449\u0438\u0442\u0438\u0442 \u0432\u0430\u0448 \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u043e\u0442 \u0432\u0437\u043b\u043e\u043c\u0430.","chpass_confirm_title":"\u041f\u0430\u0440\u043e\u043b\u044c \u0443\u0441\u043f\u0435\u0448\u043d\u043e \u0438\u0437\u043c\u0435\u043d\u0451\u043d!","chpass_confirm_subtitle":"\u0422\u0435\u043f\u0435\u0440\u044c \u0432\u044b \u043c\u043e\u0436\u0435\u0442\u0435 \u0432\u043e\u0439\u0442\u0438 \u0432 \u0441\u0438\u0441\u0442\u0435\u043c\u0443 \u0441 \u043d\u043e\u0432\u044b\u043c \u043f\u0430\u0440\u043e\u043b\u0435\u043c.","chemail_title":"\u0418\u0437\u043c\u0435\u043d\u0438\u0442\u044c \u043f\u043e\u0447\u0442\u0443","chemail_subtitle":"\u0427\u0442\u043e\u0431\u044b \u0438\u0437\u043c\u0435\u043d\u0438\u0442\u044c \u043f\u043e\u0447\u0442\u0443 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043d\u043e\u0432\u044b\u0439 \u0430\u0434\u0440\u0435\u0441 \u043f\u043e\u0447\u0442\u044b \u0438 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u0435 \u0435\u0451.","chemail_confirm_title":"\u0412\u0430\u0448\u0430 \u043f\u043e\u0447\u0442\u0430 \u0443\u0441\u043f\u0435\u0448\u043d\u043e \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0430!","chemail_confirm_subtitle":"\u0412\u044b \u0438\u0437\u043c\u0435\u043d\u0438\u043b\u0438 \u043f\u043e\u0447\u0442\u0443, \u043d\u043e\u0432\u0430\u044f \u043f\u043e\u0447\u0442\u0430 \u043f\u0440\u0438\u0432\u044f\u0437\u0430\u043d\u0430 \u043a \u0432\u0430\u0448\u0435\u0439 \u0443\u0447\u0435\u0442\u043d\u043e\u0439 \u0437\u0430\u043f\u0438\u0441\u0438.","code_step_title":"\u041a\u043e\u0434 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u044f","code_sent_to":"\u041c\u044b \u043e\u0442\u043f\u0440\u0430\u0432\u0438\u043b\u0438 \u043a\u043e\u0434 \u043d\u0430 %s","err_invalid_email":"\u041d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u0444\u043e\u0440\u043c\u0430\u0442 \u043f\u043e\u0447\u0442\u044b","err_email_exists":"\u0422\u0430\u043a\u0430\u044f \u043f\u043e\u0447\u0442\u0430 \u0443\u0436\u0435 \u0437\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u0430","err_enter_full_code":"\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043f\u043e\u043b\u043d\u044b\u0439 \u043a\u043e\u0434 \u0438\u0437 \u043f\u0438\u0441\u044c\u043c\u0430","err_wrong_code":"\u041d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u043a\u043e\u0434. \u041f\u043e\u043f\u0440\u043e\u0431\u0443\u0439\u0442\u0435 \u0435\u0449\u0451 \u0440\u0430\u0437.","err_wrong_code_short":"\u041d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u043a\u043e\u0434.","err_check_credentials":"\u041f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u0441\u0442\u044c \u0432\u0432\u0435\u0434\u0451\u043d\u043d\u043e\u0439 \u043f\u043e\u0447\u0442\u044b \u0438\u043b\u0438 \u043f\u0430\u0440\u043e\u043b\u044f","err_passwords_mismatch":"\u041f\u0430\u0440\u043e\u043b\u0438 \u043d\u0435 \u0441\u043e\u0432\u043f\u0430\u0434\u0430\u044e\u0442","err_min_8_chars":"\u041c\u0438\u043d\u0438\u043c\u0443\u043c 8 \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0432","err_age_18":"\u0414\u043b\u044f \u0443\u0447\u0430\u0441\u0442\u0438\u044f \u0432 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0435 \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e \u0431\u044b\u0442\u044c \u0441\u0442\u0430\u0440\u0448\u0435 18 \u043b\u0435\u0442","err_age_consent":"\u041d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044c \u0432\u043e\u0437\u0440\u0430\u0441\u0442 \u0438 \u0441\u043e\u0433\u043b\u0430\u0441\u0438\u0435","err_send_code_failed":"\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u043e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u043a\u043e\u0434","btn_next":"\u0414\u0430\u043b\u0435\u0435","btn_login":"\u0412\u043e\u0439\u0442\u0438","btn_submit":"\u041e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u0437\u0430\u044f\u0432\u043a\u0443","referrals_suffix":"\u0440\u0435\u0444\u0435\u0440\u0430\u043b\u043e\u0432","people_suffix":"\u0447\u0435\u043b\u043e\u0432\u0435\u043a","current_month":"\u0422\u0435\u043a\u0443\u0449\u0438\u0439 \u043c\u0435\u0441\u044f\u0446","modal_general":"\u041e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u0437\u0430\u044f\u0432\u043a\u0443","modal_streamers":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u041f\u0440\u0438\u0432\u043b\u0435\u0447\u0435\u043d\u0438\u0435 \u0441\u0442\u0440\u0438\u043c\u0435\u0440\u0448","modal_operators":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u041f\u0440\u0438\u0432\u043b\u0435\u0447\u0435\u043d\u0438\u0435 \u043e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u043e\u0432","modal_onlyfans":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 OnlyFans \u043c\u043e\u0434\u0435\u043b\u0438","modal_sexters":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u0421\u0435\u043a\u0441\u0442\u0435\u0440\u044b","modal_friends":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u0420\u0435\u0444\u0435\u0440\u0430\u043b\u044c\u043d\u0430\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0430","modal_interviewers":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u0418\u043d\u0442\u0435\u0440\u0432\u044c\u044e\u0435\u0440\u044b","modal_ambassadors":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u0410\u043c\u0431\u0430\u0441\u0441\u0430\u0434\u043e\u0440\u0441\u043a\u0430\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0430","modal_calculator":"\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u2014 \u041a\u0430\u043b\u044c\u043a\u0443\u043b\u044f\u0442\u043e\u0440 \u0434\u043e\u0445\u043e\u0434\u0430","calc_streamers_cpa":"\u0421\u0442\u0440\u0438\u043c\u0435\u0440\u0448\u0438 \u0437\u0430 \u0441\u043e\u0431\u0435\u0441\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435","calc_interviews_month":"\u0421\u043e\u0431\u0435\u0441\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0439 \u0432 \u043c\u0435\u0441\u044f\u0446","calc_rate_per_interview":"\u0421\u0442\u0430\u0432\u043a\u0430 \u0437\u0430 \u0441\u043e\u0431\u0435\u0441\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435","calc_streamers_ppd":"\u0421\u0442\u0440\u0438\u043c\u0435\u0440\u0448\u0438 \u0437\u0430 \u0440\u0430\u0431\u043e\u0447\u0438\u0435 \u0434\u043d\u0438","calc_working_models":"\u0420\u0430\u0431\u043e\u0442\u0430\u044e\u0449\u0438\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439","calc_working_days":"\u0420\u0430\u0431\u043e\u0447\u0438\u0445 \u0434\u043d\u0435\u0439 \u0432 \u043c\u0435\u0441\u044f\u0446","calc_new_models_bonus":"\u041d\u043e\u0432\u044b\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u0432 \u043c\u0435\u0441\u044f\u0446 \u2014 \u0431\u043e\u043d\u0443\u0441 \u0437\u0430 2-\u0439 \u0440\u0430\u0431\u043e\u0447\u0438\u0439 \u0434\u0435\u043d\u044c","calc_bonus_per_model":"\u0411\u043e\u043d\u0443\u0441 \u0437\u0430 \u043c\u043e\u0434\u0435\u043b\u044c, \u043f\u043e \u0440\u0435\u0433\u0438\u043e\u043d\u0443","calc_streamers_bonus":"\u0411\u043e\u043d\u0443\u0441 \u0437\u0430 2-\u0439 \u0440\u0430\u0431\u043e\u0447\u0438\u0439 \u0434\u0435\u043d\u044c (PPD)","calc_operators_cpa":"\u041e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u044b \u0437\u0430 \u0441\u043e\u0431\u0435\u0441\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435","calc_operators_result":"\u041e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u044b \u0437\u0430 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442","calc_operators_with_result":"\u041e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u043e\u0432 \u0441 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u043e\u043c","calc_models_attracted":"\u041c\u043e\u0434\u0435\u043b\u0435\u0439 \u043f\u0440\u0438\u0432\u043b\u0435\u0447\u0435\u043d\u043e","calc_content_plans":"\u041a\u043e\u043d\u0442\u0435\u043d\u0442-\u043f\u043b\u0430\u043d\u043e\u0432 \u043d\u0430 \u043c\u043e\u0434\u0435\u043b\u044c (\u0434\u043e 5)","calc_sexters":"\u0421\u0435\u043a\u0441\u0442\u0435\u0440\u044b","calc_people_attracted":"\u0427\u0435\u043b\u043e\u0432\u0435\u043a \u043f\u0440\u0438\u0432\u043b\u0435\u0447\u0435\u043d\u043e","calc_referral_program":"\u0420\u0435\u0444\u0435\u0440\u0430\u043b\u044c\u043d\u0430\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0430","calc_friends_attracted":"\u0414\u0440\u0443\u0437\u0435\u0439 \u043f\u0440\u0438\u0432\u043b\u0435\u0447\u0435\u043d\u043e","calc_interviewers":"\u0418\u043d\u0442\u0435\u0440\u0432\u044c\u044e\u0435\u0440\u044b","calc_language_pair":"\u042f\u0437\u044b\u043a\u043e\u0432\u0430\u044f \u043f\u0430\u0440\u0430","calc_standard_prefix":"\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442 $","calc_premium_prefix":"\u041f\u0440\u0435\u043c\u0438\u0443\u043c $","calc_candidates_month":"\u041a\u0430\u043d\u0434\u0438\u0434\u0430\u0442\u043e\u0432 \u0432 \u043c\u0435\u0441\u044f\u0446","calc_ambassadors":"\u0410\u043c\u0431\u0430\u0441\u0441\u0430\u0434\u043e\u0440\u0441\u043a\u0430\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0430","calc_partner_count":"\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u043f\u0430\u0440\u0442\u043d\u0451\u0440\u043e\u0432","calc_interviews_per_partner":"\u0421\u043e\u0431\u0435\u0441\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0439 \u043e\u0442 \u043f\u0430\u0440\u0442\u043d\u0451\u0440\u0430 \u0432 \u043c\u0435\u0441\u044f\u0446","filter_new":"\u0421\u043d\u0430\u0447\u0430\u043b\u0430 \u043d\u043e\u0432\u044b\u0435","filter_completed":"\u0421\u043d\u0430\u0447\u0430\u043b\u0430 \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u043d\u044b\u0435","filter_old":"\u0421\u043d\u0430\u0447\u0430\u043b\u0430 \u0441\u0442\u0430\u0440\u044b\u0435","filter_unactive":"\u0421\u043d\u0430\u0447\u0430\u043b\u0430 \u043d\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0435","copied":"\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e!","show_qr":"\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c QR-\u043a\u043e\u0434","hide_qr":"\u0421\u043a\u0440\u044b\u0442\u044c QR-\u043a\u043e\u0434","nothing_found":"\u041d\u0438\u0447\u0435\u0433\u043e \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e","delete_confirm":"\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b, \u0447\u0442\u043e \u0445\u043e\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043b\u0438\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442? \u042d\u0442\u043e \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043d\u0435\u043b\u044c\u0437\u044f \u043e\u0442\u043c\u0435\u043d\u0438\u0442\u044c.","load_error":"\u041e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438. \u041f\u043e\u043f\u0440\u043e\u0431\u0443\u0439\u0442\u0435 \u043e\u0431\u043d\u043e\u0432\u0438\u0442\u044c \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0443."}};
+//# sourceURL=theme-main-js-extra
+</script>
+<script id="theme-main-js" src="https://huntme.partners/wp-content/themes/hunt/js/main.js?ver=1793988742"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://huntme.partners/wp-includes/js/comment-reply.min.js?ver=7.2"></script>
+<script id="hm3-pages-js" src="https://huntme.partners/wp-content/themes/hunt/js/hm3/hm3-pages.js?ver=1793992945"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://huntme.partners/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://huntme.partners/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<div id="hm-ytw" class="hm-ytw" hidden role="dialog" aria-labelledby="hm-ytw-t">
+    <button type="button" class="hm-ytw__x" aria-label="Закрыть" data-ytw-close>&times;</button>
+    <div class="hm-ytw__h"><span class="hm-ytw__ava" role="img" aria-label="Серый Кардинал"></span><div><p class="hm-ytw__t" id="hm-ytw-t">Ты по ссылке от Серого Кардинала</p><p class="hm-ytw__tag">Проверено Кардиналом ✅</p></div></div>
+    <p class="hm-ytw__p">Это HUNT ME — та вакансия, которую он ставит под своими роликами. Ты приводишь кандидатов по готовым скриптам, а собеседования и обучение берут на себя студии. Есть офферы, где платят уже за приход кандидатки на собеседование, даже если её не взяли. Выплаты каждый понедельник в USDT, любую транзакцию видно в блокчейне.</p>
+    <p class="hm-ytw__n">Регистрация бесплатная, вложений не нужно. Код придёт на почту, если не видно — загляни в «Спам».</p>
+    <div class="hm-ytw__a">
+        <button type="button" class="hm-ytw__go registration__event" data-modal="1" data-offer="youtube_welcome">Начать бесплатно</button>
+        <button type="button" class="hm-ytw__later" data-ytw-close>Позже</button>
+    </div>
+</div>
+<style>
+.hm-ytw{position:fixed;right:16px;bottom:16px;z-index:9990;max-width:360px;padding:18px 18px 16px;border-radius:14px;
+  background:#121214;color:#f2f2f2;border:1px solid #c8102e;box-shadow:0 12px 40px rgba(0,0,0,.45);font-size:15px;line-height:1.45}
+.hm-ytw[hidden]{display:none}
+.hm-ytw__h{display:flex;gap:12px;align-items:center;margin:0 24px 10px 0}.hm-ytw__ava{width:48px;height:48px;border-radius:50%;border:2px solid #c8102e;flex:0 0 auto;background:#000 url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAYKADAAQAAAABAAAAYAAAAAD/wAARCABgAGADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwADAwMDAwMEAwMEBgQEBAYIBgYGBggKCAgICAgKDQoKCgoKCg0NDQ0NDQ0NDw8PDw8PEhISEhIUFBQUFBQUFBQU/9sAQwEDAwMFBQUJBQUJFQ4MDhUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUV/90ABAAG/9oADAMBAAIRAxEAPwD8tgN3WmlQD7CripyB+FIIi8mMdaBpBEvAyM8//XrQjtXkPyISSTXTeHvC1/rUyxW8W4csztgKAOSWJ4AA6k11l9q/hbwlutbGFdW1Bc7pJMiBG/2V4ZyPUkL6A9a4a+OUX7Omrvsuh9dlfCs6tL61i5qnT7vd+hx1h4O1rVG22lrJIT/dUtj646V0Q+GmpKoF08FuwOSJJ4kI+oZga5nUfG3ibWMxNdssAwFgi/dxgHoAi4X9M0+x8Na/qMRvJXMEOM73OAfpnGfwrlnVrrWc0vLc97CYLKpNwwuHnVtu27L+vmdA3wx1SUn7M0E5PQRzxOT9ArE/pWDf+CtX019l3ayRHtuUjP0z1/Cq9zoer2qG4trgXCr1KMGIPv3qbTPHHiXSP3Aunkh6NBL+8iPsUbK/pmiFSvvCSflsycRhMpTUMTRlSvs07ow5bKaBsOpX09qYQAvXmvcQ3hbxDZQy36JpV5KisJBu8h2I6Fckr9RkeoHWvNPE3hq90a5eOSMqh+ZGBBDKeVZWHBBHQg8100MfGT5Jqz7M8TNuFJ0aX1nCzVSn3W69TiZHwDgcmo4SS49zUrAljkdKWFCGB9+K7z49o//Q/MnhSARmuo8L+HrnW79IYlwpJLMeFCgZLMT0AAJJ7CsG3RJ5lQAsxwPxr2SVo/DPhyG1iGb7Vk3OV4ZYFPyr7F2BJ/2QOxNcOPrSilTp7vRH2PCeU0q0p4vFL91TV35vsV9X1u3tojoOhHy7FMLLOBhp2Xu3fbn7q+mCRnp5FqFo0moz85IYj6g45/Wu6jVpI5C0ZAxk5Kg57DrR4c0O51rU1BTBmm4J+6FyOc+gAya4k44aDf3vq2fQSo4jOcTBS6uyS0SRo+H/AA5a6VpK6/qUQkec7bWFujFeCzf7I9O59hWZq+qXV4WeeYkgEKo+ULx0UDAArS8aeKk1DVl0Tw7H9oitNttAB9xdvy8D+Ik5JPTPrVUfDHxZd6VBrt5OqRTgMFJ2lQRnLZwMYDHj0NdWBpae1qr3n+B5nE+ZJTeAwDtShpps2upxFvqc1lMZoJCpVj05GM9Dng+9dFcWVrr+mS6rZRiO6t/+PiIdCDwGUemeCO30NOT4beI5hMLRw7QR+YUYgbkK7gVIJXJHbNUfCN8+l6/Da3ybUnJglQjqrjaePUHkevaqx1PT2lPdfic3DOP/AHqwWMd6c3bXo+5Jd3UVzbWkCLIxhjVflBC7gMHp3966fQNft5oD4a8Ski1kJMEjglrct0ZT1K5+8v1I56894j0i503U57VHY7X/AIWJBB6EeuR0rLk0u6RRP9pdsd9xOD6Ak/rXJenXpq731T6pnt8uMyrGzaWzs10aLXiXw7Pot7JBKMgHcrLyGBGVZT3BByDWFGgGDjkc16tZEeJPC0lncENf6Om6JjyzwE/MpPcoTkf7JI7CvMDH5cpRhxu5wOtdeAxDknCe638zwOK8pp0ZwxWGX7uorryfY//R/OzwbpjanrltbqM+bIqg+hJxn8K9C8Q3EWp+IZnQ/uEIiiUcARoNqj/vkD+dY/wvC/20J1GTFFO4/wB5I2YfqKu2Vj5+pR73TcZFCh9xO7oPlHHNeTJ3xM5dkfpuGpqGS0KS0dSV3522Oj+wWVrGqSBWEaB9hbksw5HXnsDXWeOvGV3aeCmDx21vIkYtbb7NBFDguDuYFFBwFyOv8Qrl7+weW/Ms5+ZrgFcqQFAbGFJHIIGPasr4qxyDRNMGMKzyEgDHIVfz4rzcR+8q04TW7Ps8vorDYLF4qlvCLS7pvQ868IXtvpUb6rcx+eiP+8VR8+ByT36fh296+hIfjNoutW9ho+j2z25iGCk24BsBsDALYCg/KVIJ5BwCSPA/h3qMNveT2V3GssDYdkZWIIPysMLzyCOn5HofZdH8P+Gk8X50rSBazMJJoVUsyxQx20ruT5oUDflQGbGMcBTX0MnZs/GaMXKMbNW6mtofxN8LeF9UltvEcjxEFxcNbxCQyiRVGMYX0yW454AIGa+cvGF1ZXeqyappRcwSSs8chBViM5ViMnByD34xXtOp2/w2f4nsni6yZVS4uIb6BnaNC0UhWJl2kYyoAIDAcfXPmHxP1fSr3W5bPRI44bGGQiFI+fLjAAVGYABiMckAAcAZxk1FpmVaMop3a027nbalPa6zpGma2yFWubZUdlBz5kQ8tugPUrmsGCITq9tjO9MoNpwCozk5A7dBXWeANDbX/BLQfaGt/sty+0hGfO9VJACkY6E0kXh+Cy1GJG1PftcAqYZQTyMjlq+Zw8XGU4R6PQ/b86rRq0cNXmtZxV357M4/wldvYeIIWZS0BfyphwAUlBVx/wB8k1leKLA6VrN1aMBmKRkJPfBxn8a7FtIgt9VNik8cizySMzsrKq+WBxjDEkjuB1qj8TohF4hc5VmkSFuOjFo1YnnHUnNenTdsRGS6o+IxcFUyetRbu6UrryTP/9L4N+GBcav5KttM0U8S/wC88TKv6kVylnrWqW+tR77hv3UobBVeqnPerXhDUX0zV7e6Q/NDIHA9cEHFTeL9GbTvFtwlshaCaQTW5XndHL8yf+OsAffivJnaNeafVH6Th+arlGHqU9XTm00uzPSIZ53e6jmkbdHcOwdcAkAkqx+gYYFdN460mfU/h/HqaIxWylQsWHO11C7j7EgVNpmhQDT7XV9XmFokiosgKkszKoUYUc/MoBycDrzWZ498dadfaKvhjQgy28fMjOR+8IAA4HQL2GTnr1xnxKdSVepD2avZ6vofq+Lw9HLMvxCxbS9orJX1Z86aXeLp2qpNJxETskON2FbgkDjJHUD2q5f3mtaFrVwsV1LC6s2x1JAeJxlWAyQVZSD3BB71jxWsl3dmFBknJx7Dk9aZdC63rbTOz/Z8xorEnaMk4APQZJ49a+uSV7Pc/mybmk5R2vp6jby9u9Qna5vZnnmcks7kknPPU1BCP3opoQhsd6emFkBPAXk1TWlkc8G+ZN9z7h+DWkQS+BZGSUGU3DM6qfmQFAFLD0OGqpd6cU1QIJkZGYFsxvnbnnbkcYHXFeE+APiDP4RuZJZt8tveRmOSFHKHaTlW3DPIIyBj/wCv7Nbalaa3bS6zpuo3CFkZEinZgyyFegO4hsDJ49q+Srylh6knNaPr0uz+jMrp0c6wFCnhppTp7rrZHEymU+I4HVBIQ8pCAYB+UHoB1rnvim5m8RSR4IMaxpx1Uqigjt0Irb0bTbqXxJCLy6cpCxlkJLArGo3OQSTgbR+JrgPFeovqOr3N25+aaRm/M5/SvUpSjKvCMdkj8/zDDVMNlWJq19JVJ2Se9lc//9P8zbdzFKj5wVPNe3WmoJqnhxNQt41k1XSE272AZvILZDAHqyMcH0Ug9jXgZIBzn6V0XhnxHcaHfxzxMCAcEMMhg2QykHghgSCD1FedmOF9rFSSu1r6n3HBXECwVaVGq2oTVm1un3+R6Jovi0Sz3NlrEjtbXQ2uzfMyt2YZ7gn8sjvXJ+ItGvdJnaJxvgZS8cqklXB5DKfTj6g8HmtjxH4cgvbZvEXhtj9jk2tPCp3NbsTyCOpQn7rduATnquj+KrSO2Gka+Uu7M8BGJDIT1ZWGSp9ex7g1zUpqL9tQV11XU+lx9GVVLLs0nZrWFTo129DzWGdra6s718bh98gjJ5Ocj3Wt7UrWJtolRmeA7XmRWO4NypPOSMcfXPtXW33gKx1VDP4Zvo7oEhhFIVjlHt8xAb6g/gOlUbnwx4pso0ElpMzD5dpjJUAdwwHf2NdDx9GbTTs+z3PDhwlmOGUoVaTlB6prVM868uBWMakBF+aRzycegHqelVAVeR5CvyDkAdB6Cu0PgrxPqMmIdNlVQScLGQBnqSxAHPqTXU6d8O7ewj87xNfQ2kYO5o1ZXkOOi4U7QfqfwPSqnmNCCu5XfZbnFhuDcyxUuWFJxit29EkcN4c8PX2u3gIHlwoN8srcIiDqzHsB+vQc10PijX4y1vomhsy2dp8qN0Z2P3nb3Yjp2GB2rX1m/lnt/wCwvDUYt7I/MVQEs+B96Rup9ugHYCl0DwZBpSL4h8UMptEy0UO7DTuP4R3Cg/eb8Bz04p1lJqvXWnRdbn1WHwEqMXleWO7f8Sp0S8vI6O1vLvRvBwn1GQvqGprtiZuXjtgeef8AbYADvtB7EV5HK7TTu4OSDx34ra8S+I59ZvpZnYAHAVVGFVVGFUDoAAAAB0rmQ46jjoa7cvwzpxc5KzevofMcZ56sXVhhqMm4U1ZN7t9z/9T8tC5xyeaBnIYHBphHJzzUig4wOtAHZeHPFN5ok6yQSFTjaykZUg8FWU5BBHUEEGu4m0rwl4rBuLORNG1EjJQ5+zyHvtIy0ZPocr6EDivGQuwBvXitS0lljRWiYhuTn8eK4K+BUn7Sm7Puup9hlXFbpUlhMZBVaXZ7rzR2F14U8W6CfPhtZmgHInhYyRkezLlfzP1FTWviLxPCpVbiaJwDtCsRz74/xqjY+LNZ0w77e6kjYHGVYjP1xW+PiVq7kCdopz6ywxOf++mUmuKpQrvScFLzPqMDmmUw97C4mdK/R7fgSDWNbvbF/wC0LydWY5KhywGPTOW5qZdA1DWlWWHTp5I1UZnuCY4R/tF5Sq/l+Aqo3xJ1hObcxQn1jhiQj8VUH9a5nUfFus6q5a5upZD6sxYj6ZPFZ08JXv7sUjtxnEGVOCVevKq7bW3+b/yPSkl0Lwpb/wCkTx6jeAfLFECtuh/2jwZCPYAepPSvNPEHiq+1y5aW4kLZAAHAAA6AKMAADgAVy89xNKTvcnPqarg9ia9DD4CMX7Sbu+/Y+Nzji+eIpfVcJBU6XZbv1JTIDyRyaekoJweRVU5PFKnBFegfGH//2Q==) center/cover no-repeat}.hm-ytw__t{margin:0;font-weight:700;font-size:17px;line-height:1.25}.hm-ytw__tag{margin:2px 0 0;font-size:13px;color:#b9b9be}
+.hm-ytw__p{margin:0 0 8px}
+.hm-ytw__n{margin:0 0 14px;font-size:13px;color:#b9b9be}
+.hm-ytw__a{display:flex;gap:10px;flex-wrap:wrap}
+.hm-ytw__go{flex:1 1 auto;padding:11px 16px;border:0;border-radius:10px;background:#c8102e;color:#fff;font-weight:700;cursor:pointer}
+.hm-ytw__later{padding:11px 12px;border:0;background:none;color:#b9b9be;cursor:pointer}
+.hm-ytw__x{position:absolute;top:8px;right:10px;border:0;background:none;color:#8a8a90;font-size:22px;line-height:1;cursor:pointer}
+/* WordPress заменяет эмодзи картинкой, а размер ей задаёт стиль темы: на новых страницах его нет, и значок растягивался на весь экран */
+.hm-ytw img.emoji,.hm-ytw img.wp-smiley{display:inline!important;width:1em!important;height:1em!important;margin:0 .1em!important;vertical-align:-.1em!important;box-shadow:none!important;background:none!important;border:0!important}
+/* Телефон: нижняя полоса, а не окно на весь экран. Первый экран и кнопка сайта остаются видны */
+@media (max-width:600px){
+  .hm-ytw{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:none;padding:14px 14px 12px;font-size:14px;line-height:1.35}
+  .hm-ytw__h{margin:0 22px 8px 0;gap:10px}
+  .hm-ytw__ava{width:40px!important;height:40px!important}
+  .hm-ytw__t{font-size:15px;line-height:1.2;margin:0}
+  .hm-ytw__tag{font-size:13px;margin:2px 0 0}
+  .hm-ytw__p{display:none}
+  .hm-ytw__n{display:none}
+  .hm-ytw__go{padding:10px 14px}
+}
+</style>
+<script>
+(function () {
+    try {
+        var m = document.cookie.match(/(?:^|;\s*)hm_src=([^;]+)/);
+        var src = m ? decodeURIComponent(m[1]) : '';
+        // только коды канала «Серый Кардинал»: deloN (ролики), bio (шапка), sh (шортсы). Через go.huntme.partners
+        // ходят и другие блогеры (их слово тоже даёт youtube:<слово>) — им карточка с маской Кардинала не нужна.
+        if (!/^youtube:(delo\d{1,4}|bio|sh)$/i.test(src)) return;
+        var KEY = 'hm_ytw_closed';
+        var closed = parseInt(localStorage.getItem(KEY) || '0', 10);
+        if (closed && Date.now() - closed < 30 * 86400000) return;
+        var box = document.getElementById('hm-ytw');
+        if (!box) return;
+        var phone = window.matchMedia && matchMedia('(max-width:600px)').matches;
+        var seen = false;
+        try { seen = phone && sessionStorage.getItem('hm_ytw_seen') === '1'; } catch (x) {}
+        if (seen) return;
+        // не перекрывать первый экран сразу: зритель сначала видит, куда попал
+        setTimeout(function () {
+            if (phone && window.scrollY > 120) return;
+            box.hidden = false;
+            if (!phone) return;
+            // Телефон: начал листать, значит карточка не нужна. Закрывать вручную не обязательно
+            try { sessionStorage.setItem('hm_ytw_seen', '1'); } catch (x) {}
+            var y0 = window.scrollY;
+            var off = function () {
+                if (Math.abs(window.scrollY - y0) < 80) return;
+                box.hidden = true;
+                window.removeEventListener('scroll', off);
+            };
+            window.addEventListener('scroll', off, { passive: true });
+        }, 4000);
+        box.addEventListener('click', function (e) {
+            if (e.target.closest('[data-ytw-close]')) {
+                box.hidden = true;
+                try { localStorage.setItem(KEY, String(Date.now())); } catch (x) {}
+            }
+        });
+    } catch (e) {}
+})();
+</script>
+    	<script>
+	(function () {
+		try {
+			var p = new URLSearchParams(window.location.search);
+			var src = p.get('utm_source');
+			if (!src) return;
+			var camp = p.get('utm_campaign') || '';
+			(window.hmConsentRun || function (f) { f(); })(function () {
+				document.cookie = 'hm_src=' + encodeURIComponent(src + ':' + camp) +
+					';path=/;max-age=' + (30 * 86400) + ';SameSite=Lax';
+			});
+		} catch (e) {}
+	})();
+	</script>
+<script>window.HM_CONSENT_T=["Мы используем cookie для аналитики и учёта источников трафика.","Подробнее","Принять","Отклонить","\/ru\/cookie-policy\/"];(function () {
+  if (!window.hmConsentGrant) return;
+  var T = window.HM_CONSENT_T, box, auto = false;
+  function beacon(t) {
+    try {
+      if (!window.fetch || !window.URLSearchParams) return;
+      var b = new URLSearchParams();
+      b.append("action", "hm_track_click");
+      b.append("type", t);
+      fetch("/wp-admin/admin-ajax.php", { method: "POST", body: b, credentials: "omit", keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  function set(v) {
+    document.cookie = "hm_consent=" + v + ";path=/;max-age=" + 180 * 86400 + ";SameSite=Lax" + (location.protocol === "https:" ? ";Secure" : "");
+    if (auto) beacon(v === "granted" ? "consent_granted" : "consent_denied");
+    auto = false;
+    if (v === "granted") hmConsentGrant(); else hmConsentDeny();
+    if (box) { box.remove(); box = null; }
+  }
+  function show(isAuto) {
+    if (box) return;
+    var st = document.getElementById("hmConsentCss");
+    if (!st) {
+      st = document.createElement("style");
+      st.id = "hmConsentCss";
+      st.textContent = ".hm-consent{position:fixed;z-index:60;left:16px;bottom:16px;width:min(420px,calc(100vw - 32px));padding:18px 20px;border-radius:14px;background:#141517;color:#f4f4f6;border:1px solid rgba(255,255,255,.14);box-shadow:0 16px 40px rgba(0,0,0,.45);font:400 15px/1.4 Onest,system-ui,sans-serif}.hm-consent p{margin:0 0 14px;color:#f4f4f6}.hm-consent a{color:#f4f4f6;text-decoration:underline}.hm-consent div{display:flex;gap:8px}.hm-consent button{flex:1;min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#f4f4f6;font:600 15px/1 Onest,system-ui,sans-serif;cursor:pointer}.hm-consent button:hover{background:rgba(255,255,255,.1)}.hm-consent button:focus-visible{outline:2px solid #fff;outline-offset:2px}@media(max-width:860px){.hm-consent{bottom:76px;left:12px;width:calc(100vw - 24px)}}";
+      document.head.appendChild(st);
+    }
+    box = document.createElement("div");
+    box.className = "hm-consent";
+    box.setAttribute("role", "region");
+    box.setAttribute("aria-label", "Cookie");
+    var p = document.createElement("p");
+    p.textContent = T[0] + " ";
+    var a = document.createElement("a");
+    a.href = T[4];
+    a.textContent = T[1];
+    p.appendChild(a);
+    var d = document.createElement("div");
+    [[T[2], "granted"], [T[3], "denied"]].forEach(function (b) {
+      var x = document.createElement("button");
+      x.type = "button";
+      x.textContent = b[0];
+      x.onclick = function () { set(b[1]); };
+      d.appendChild(x);
+    });
+    box.appendChild(p);
+    box.appendChild(d);
+    document.body.appendChild(box);
+    auto = !!isAuto;
+    if (auto) beacon("consent_show");
+  }
+  if (window.hmConsentEU && !window.hmConsentValue()) show(true);
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("[data-hm-consent-open]")) { e.preventDefault(); show(false); }
+  });
+})();</script>
+<script>window.lazyLoadOptions = [{
+                elements_selector: "img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",
+                data_src: "lazy-src",
+                data_srcset: "lazy-srcset",
+                data_sizes: "lazy-sizes",
+                class_loading: "lazyloading",
+                class_loaded: "lazyloaded",
+                threshold: 300,
+                callback_loaded: function(element) {
+                    if ( element.tagName === "IFRAME" && element.dataset.rocketLazyload == "fitvidscompatible" ) {
+                        if (element.classList.contains("lazyloaded") ) {
+                            if (typeof window.jQuery != "undefined") {
+                                if (jQuery.fn.fitVids) {
+                                    jQuery(element).parent().fitVids();
+                                }
+                            }
+                        }
+                    }
+                }},{
+				elements_selector: ".rocket-lazyload",
+				data_src: "lazy-src",
+				data_srcset: "lazy-srcset",
+				data_sizes: "lazy-sizes",
+				class_loading: "lazyloading",
+				class_loaded: "lazyloaded",
+				threshold: 300,
+			}];
+        window.addEventListener('LazyLoad::Initialized', function (e) {
+            var lazyLoadInstance = e.detail.instance;
+
+            if (window.MutationObserver) {
+                var observer = new MutationObserver(function(mutations) {
+                    var image_count = 0;
+                    var iframe_count = 0;
+                    var rocketlazy_count = 0;
+
+                    mutations.forEach(function(mutation) {
+                        for (var i = 0; i < mutation.addedNodes.length; i++) {
+                            if (typeof mutation.addedNodes[i].getElementsByTagName !== 'function') {
+                                continue;
+                            }
+
+                            if (typeof mutation.addedNodes[i].getElementsByClassName !== 'function') {
+                                continue;
+                            }
+
+                            images = mutation.addedNodes[i].getElementsByTagName('img');
+                            is_image = mutation.addedNodes[i].tagName == "IMG";
+                            iframes = mutation.addedNodes[i].getElementsByTagName('iframe');
+                            is_iframe = mutation.addedNodes[i].tagName == "IFRAME";
+                            rocket_lazy = mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');
+
+                            image_count += images.length;
+			                iframe_count += iframes.length;
+			                rocketlazy_count += rocket_lazy.length;
+
+                            if(is_image){
+                                image_count += 1;
+                            }
+
+                            if(is_iframe){
+                                iframe_count += 1;
+                            }
+                        }
+                    } );
+
+                    if(image_count > 0 || iframe_count > 0 || rocketlazy_count > 0){
+                        lazyLoadInstance.update();
+                    }
+                } );
+
+                var b      = document.getElementsByTagName("body")[0];
+                var config = { childList: true, subtree: true };
+
+                observer.observe(b, config);
+            }
+        }, false);</script><script data-no-minify="1" async src="https://huntme.partners/wp-content/plugins/rocket-lazy-load/assets/js/19.1.2/lazyload.min.js"></script></body><script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'sxb1plzcpnl489545'},{'dcenter':'sxb1'},{'cp_id':'9889488'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>

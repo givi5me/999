@@ -1,0 +1,265 @@
+==== N1_intake_basics
+  [tinyfish] count=6 err=
+    - How to Run a Recruiting Intake Meeting | Kixlogic Insights | https://kixlogic.com/blog/a-better-way-to-run-the-intake-meeting/
+    - Hiring Manager Intake Meeting Questions for Developer Roles | https://ruzora.com/blog/hiring-manager-intake-meeting-questions
+    - How to run an intake meeting: essential info for recruiters | https://celential.ai/blog/intake-meeting
+    - How to Conduct an Intake Meeting with Hiring Managers | https://www.linkedin.com/top-content/communication/tips-for-conducting-interviews/how-to-conduct-an-intake-meeting-with-hiring-managers/
+    - Intake Meeting With a Hiring Manager: Agenda + Questions | https://fasthire.com/blog/intake-meeting-hiring-manager
+    - Hiring Manager-Recruiter Intake Meeting Questions | https://manatal.com/interview-question/hiring-manager-recruiter-intake-meeting-questions
+  [keenable] count=6 err=
+    - 30 Intake Meeting Questions for Recruiters | https://interviewersignal.com/blog/intake-meeting-questions
+    - How to run an intake meeting (recruiting kickoff) | https://dover.com/hiring-guides/how-to-run-an-intake-meeting
+    - Agenda Template and Questions to Ask | https://cs-recruiters.com/resources/industry-trends/intake-meeting-agenda
+    - Hiring manager-recruiter intake meeting questions | https://resources.workable.com/hiring-manager-intake-meeting-questions
+    - Recruitment intake meeting: agenda, questions and checklist | https://vettarasearch.com/blog/recruitment-intake-meeting-checklist
+    - Hiring Manager Intake Meeting: 15 Questions to Ask | https://canvider.com/blog/hiring-manager-intake-meeting
+==== N2_intake_form
+  [tinyfish] count=6 err=
+    - Job Requisition Form Template | Formspace | https://formspace.com/templates/job-requisition-form
+    - recruitee.com/hubfs/2025 - Checklists and Templates/2025 - EN - Checklist and Templates -  | https://recruitee.com/hubfs/2025%20-%20Checklists%20and%20Templates/2025%20-%20EN%20-%20Checklist%20and%20Templates%20-%20Hiring%20manager%20intake%20form.pdf
+    - Email-template-to-request-an-intake-meeting -From-recruiter-to-hiring-manager.docx | https://www.coursehero.com/file/43352440/Email-template-to-request-an-intake-meeting-From-recruiter-to-hiring-managerdocx/
+    - What questions should recruiters ask hiring managers during intake calls? | https://www.honeit.com/blog/what-questions-should-recruiters-ask-hiring-managers-during-intake-calls
+    - Hiring Manager Intake Form Template (Digital Download) – Modern, Editable & Recruiter-Appr | https://www.etsy.com/ca/listing/4357871026/hiring-manager-intake-form-template
+    - Hiring manager intake meeting template - Weeve | https://getweeve.io/templates/role-kickoff
+  [keenable] count=6 err=
+    - Hiring Manager Intake Form and Meeting Template - TapTalent | https://taptalent.ai/hr-forms-templates/hiring-manager-intake-form
+    - Hiring Manager Intake Form Template (2026) | NTRVSTA | https://ntrvsta.com/recruiting-templates/hiring-manager-intake-form
+    - Job intake form template: send it, or fill it in on the call | https://sorinai.com/articles/job-intake-form-template
+    - Job Requisition Form Template | https://vergehr.com/form-templates/job-requisition
+    - Free Hiring Manager Intake Form | Pitch N Hire | https://pitchnhire.com/templates/hiring-manager-intake-form-template
+    - recruitee.com/hubfs/2025 - Checklists and Templates/2025 - EN - Checklist and Templates -  | https://recruitee.com/hubfs/2025%20-%20Checklists%20and%20Templates/2025%20-%20EN%20-%20Checklist%20and%20Templates%20-%20Hiring%20manager%20intake%20form.pdf
+==== N3_intake_process
+  [tinyfish] count=6 err=
+    - How to Run a Recruiting Intake Meeting | Kixlogic Insights | https://kixlogic.com/blog/a-better-way-to-run-the-intake-meeting/
+    - LinkedIn’s Head of Recruiting Shares the Checklist His Team Uses to Get the Most Out of Ev | https://linkedin.com/business/talent/blog/talent-strategy/checklist-to-improve-intake-meetings
+    - How to Run Effective Intake Meetings with Hiring Managers | Rent a Recruiter | https://rentarecruiter.com/blog/run-effective-intake-meetings-with-hiring-managers
+    - Connecting Hiring Managers and Recruiters | LinkedIn | https://business.linkedin.com/talent-solutions/resources/talent-strategy/recruiter-hiring-manager-relationships
+    - Winning the Talent Game: Key Points to Cover in Your Kick-off Meeting | https://www.linkedin.com/pulse/winning-talent-game-key-points-cover-your-kick-off-meeting-mo-reddy
+    - The Intake Meeting: Align Recruiters and Hiring Managers Before the ... | https://getyogen.com/resources/the-intake-meeting/
+  [langsearch] count=6 err=
+    - Recruiter Intake Meeting Checklist for HR & Talent Teams | https://craftnote.com/checklists/recruiters-hr_recruiter-intake-checklist
+    - Hiring Manager Kickoff Agenda Template | https://www.pitchnhire.com/templates/hiring-manager-kickoff-agenda-template
+    - Recruitment intake meeting: agenda, questions and checklist | https://vettarasearch.com/blog/recruitment-intake-meeting-checklist
+    - Connecting hiring managers and recruiters | https://business.linkedin.com/hire/resources/talent-strategy/recruiter-hiring-manager-relationships
+    - Talent Intake Meetings: The Secret To Hiring Top Talent | https://www.careerpuck.com/blog/talent-intake-meetings-the-secret-to-hiring-top-talent
+    - Start with an intake meeting | https://apso.org.za/industry-news/328-how-to-recruit-passive-candidates-and-unveil-hidden-talent
+==== N4_kickoff
+  [keenable] count=6 err=
+    - Hiring Manager Intake Meeting Questions and Template - Kurums | https://kurums.com/hiring-manager-intake-meeting-questions
+    - How to Get Hiring Managers On Board With the Recruiting Process | https://huntrim.com/guides/hiring-manager-buy-in-recruiting-process
+    - Hiring Manager Intake Form and Meeting Template - TapTalent | https://taptalent.ai/hr-forms-templates/hiring-manager-intake-form
+    - Talent Leaders: Stakeholder Alignment Starts at Hiring Intake | https://blog.ixcommunities.com/blog/stakeholder-alignment-hiring
+    - Recruiter versus hiring manager: who owns each step of a hire. | https://content.metaview.ai/recruiter-hiring-manager-relationship
+    - Recruitment Intake Meeting: Agenda and Questions - TapTalent | https://taptalent.ai/glossary/intake-meeting
+  [langsearch] count=6 err=
+    - How to Build Strong Hiring Manager Relationships | https://foundire.com/blog/how-to-build-strong-hiring-manager-relationships/
+    - Intake Meeting : Tips & Agenda | https://www.noota.io/es/blog/intake-meeting-guide
+    - How to Run a Perfect Job Kickoff Meeting | https://foundire.com/blog/how-to-run-a-perfect-job-kickoff-meeting/
+    - What's Hiring Manager Intake ? Definition & Examples | Go Perfect | https://www.goperfect.com/blog/hiring-manager-intake
+    - How Recruiters Can Become Trusted Advisors | https://www.shrm.org/in/topics-tools/news/talent-acquisition/how-recruiters-can-become-trusted-advisors
+    - How to own every moment of your hiring experience | https://support.greenhouse.io/hc/en-us/articles/4404782461595-How-to-own-every-moment-of-your-hiring-experience
+==== N5_questions_deep
+  [tinyfish] count=6 err=
+    - The ultimate guide to intake meetings (with questions) | https://recruitee.com/blog/intake-meetings
+    - Hiring Manager Intake Meeting: Template and Questions | https://www.hirin.ai/blog/hiring-manager-intake-meeting/
+    - 28 Insightful Questions to Ask the Hiring Manager: Role Specifics, ... | https://www.coursera.org/articles/questions-to-ask-hiring-manager
+    - 22 Questions for Recruiters to Ask in a Kickoff Meeting - Gem | https://www.gem.com/blog/the-best-questions-for-recruiters-to-ask-in-a-kickoff-meeting
+    - 20 questions to ask your hiring manager | Liz Ryan | https://www.linkedin.com/posts/lizryan_20-questions-to-ask-your-hiring-manager-activity-7355585499853385729-rrQX
+    - Intake Meeting: Questions, Checklist, and Template | https://candidate.fyi/post/intake-meeting
+  [ddgs] count=6 err=
+    - Hiring Manager-recruiter Intake Meeting Questions [+Answers] | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWgP3L5XlDPY0cn8b1lqxfGtjGkIobzCSzAHPzP2IS4deinlIVqhWBVuGwN3agfYDIZOr5LDzrMQRmWUjN01IpDp_4MIFIlOG4KFe4uoj7tgtAvCd3_pfbcLWMYk3GikVgXuB8mZuUBfkVhnIxOZAAl1OfIH5i1Ah3_hFy0VacoeJpBonaKyZj6EAeKQMngrlDJWzaY6cpT-7j-Qo
+    - Recruiter intake meeting questions and template · Career1 | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWgaesxjT1ebGLXKAoCSGpAzNPEZvKaQKo9jEBvnHo5L10ltgnGTKryhWb38gSL403cg8cmwVCRP2Y8EgWeJPxLq7i4U1Nqu2QEnPYTrYMUA9QHxR7WANfA-v8GiMDu50bB9ewbd-J2Q2WCEHfUErT2zs0YVsi7wqYfLgCG4WQhlBXU6qzDA
+    - Intake Meeting: Agenda Template and Questions to Ask | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWgtGkaLmplaLzirukwp7r-adp0QZRcLJpSXOX-cSrrYOHk5v7V4xdGLo4KTqwDHfxD8hZmYGknWXvkXWCGgv-HwFaRGTIf7lh_tQ158lYsurxs76-SCMRlsnzd3uDncOPboldF957GS3-df7_494aeg8G6XDBbZ4j5D4G7InUI44cT2rNGj7lnJz6JSEKVsgDt0Jt0-jJ_oRT4aN4vyUG
+    - Intake Meeting: Questions and Template (2026) - Work Insiders | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWg_Lls_VbeBrLFjAI5xrLdalte-FW65XJ-XKz_0BwG9kQD7GBCNb2cFueOiC_Yf2uUIavJJF3lzaV960AVhTOHGOacjhDqrztUO0ihDF43ekRIkarxo7unjnZafepXwp8J-2QwtVUH1HOkSpLmJxsxWTM9XWjnsa-deCj_wo
+    - The ultimate guide to intake meetings (with questions) | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWhB_LlWmXSFu1XUsJGRAD2qR-VInBcDq2W6hRXfvmiO10-7oIZ0ZwaClWAsgAWpt8ROdRQcz-XCSXVeX1JpSccGlJMgywJud1A_QQ5xgGkGaagL5oK9oI6sCjhVADJ6wVJfDmLZfja8AOwkqtUFyavdPOnygK_wPRlmKq8OwTCw
+    - Hiring Manager Intake Meeting: Template and Questions | /go/v1/AUtKbEeTDYoqaxsoYAFYmlQI7LHgutfa_Zf1x6YWhSf-KrjNn2RoYAhTpCed9QEz93i0vs1Sgc6_0Ftky8HQptPOETuHLvsQrB27bhzEE3umAK-_u2-NL00IOwZpsJUFw6J7vlHzxJ9REXgFYQDCcwJ7GtI5jc7KDPaRqxkt5rpjXPbEhDWwtKtg2q7hT2UPkA78EfVmEIFQksLHHv6Wv0pQgKzq8zFm2QEM
+==== N6_scorecard
+  [keenable] count=6 err=
+    - Candidate success profile template: an ideal candidate profile written from the work | https://interviewersignal.com/blog/candidate-success-profile-template
+    - Best practices: Creating a scorecard | https://support.greenhouse.io/hc/en-us/articles/360003500291-Best-Practices-Creating-a-Scorecard
+    - How to Build a Hiring Scorecard (With a Template and Example) | https://allthingsworkplace.com/hiring-scorecard-play
+    - behaviorhiring.com/hiring-tools/downloads/job-scorecard-template.pdf | https://behaviorhiring.com/hiring-tools/downloads/job-scorecard-template.pdf
+    - Hiring criteria: how to set them for a role and keep them the same from intake to decision | https://metaview.ai/resources/blog/hire-right-agentic-recruiting-scorecard-playbook
+    - Structured hiring guide | https://support.greenhouse.io/hc/en-us/articles/360039539772-Structured-hiring-guide
+  [tinyfish] count=6 err=
+    - Structured hiring 101 | https://cdn.prod.website-files.com/66bf84e70c6fc57dbbe0187e/6a739e9113ff6a87a262c08c_UK_Structured%20hiring%20101_Blueprint_07_22_26_compressed.pdf
+    - Sales Hiring Resources, Guides and Tools | https://www.adroitstaffing.co.uk/hiring-resource-library
+    - Job Scorecard Template | Behavior Hiring | https://behaviorhiring.com/hiring-tools/job-scorecard-template
+    - Structured hiring explained: The 6-step process for success | https://greenhouse.com/blog/structured-hiring-explained
+    - How to Build a Role Scorecard for Hiring | https://www.linkedin.com/top-content/recruitment-hr/creating-an-inclusive-hiring-process/how-to-build-a-role-scorecard-for-hiring/
+    - How to Implement a Scorecard-Based Hiring Process | https://www.linkedin.com/top-content/recruitment-hr/streamlining-the-hiring-process/how-to-implement-a-scorecard-based-hiring-process/
+==== N7_requistion_quality
+  [langsearch] count=6 err=
+    - 企业招聘面试7大痛点:如何精准甄选人才降低错配成本-企业管理实战资料库_高培商院免费下载行业白皮书-企业内训-公开课-企业管理培训课程-管理培训机构-高培商院 | http://www.gaopei.org/gaopei/xyzx_1753_5649.html
+    - 求人を出しても応募が来ない6つの原因と対策を解説!応募が来ない状況が続く企業のリスクとは | https://enterprise.goworkship.com/lp/recruit/canbe-applied-position
+    - 採用ミスマッチの事例とは?採用ミスマッチ事例から見る原因と防止策 | https://www.e-falcon.co.jp/column/hire-mismatch
+    - Thư xin việc bằng tiếng anh mẫu - tải ngay Luật sư đã kiểm duyệt Đảm bảo nội dung Dễ dàng  | https://www.mauvanban.vn/viec-lam-va-nhan-su/thu-xin-viec-bang-tieng-anh
+    - 雇用におけるミスマッチが起こる原因とは | https://www.taishoku-a.net/job/job-miss-match-2025.html
+    - 用人单位撤回offer会有什么后果?_企业百科-云南霜偏麟劳务有限公司 | http://ynlw.net/6314.html
+  [ddgs] count=0 err=
+==== N8_agency_brief
+  [tinyfish] count=6 err=
+    - \r\n \n Recruitment | Mansfield & Co Recruitment\n \r\n | https://mansfieldandco.com.au/client-brief
+    - Chapter 02. The Client Brief Before Search | http://harmonyhr.org/book/sourcing/chapters/02-client-brief.html
+    - Agency Brief Template - B2B | PDF | Target Audience | Brand | https://www.scribd.com/document/126298677/Agency-Brief-Template-B2B
+    - Free Agency Brief Template Options to Streamline Client Communication | https://clickup.com/blog/agency-brief-templates/
+    - ratearecruiter.net/api/media/file/Resource_Clients_Hiring Agency Toolkit.pdf | https://ratearecruiter.net/api/media/file/Resource_Clients_Hiring%20Agency%20Toolkit.pdf
+    - How to Write a Recruitment Brief Before You Start Hiring | https://corenglish.com/blog/how-to-write-a-recruitment-brief
+  [keenable] count=6 err=
+    - Recruitment Brief Template for Employers | TalentChoice | https://talentchoice.com.au/guides/recruitment-brief-template
+    - Client Brief Template for Recruiters: Free Job Intake Form | https://recagn.app/templates/client-brief-intake-form
+    - Recruitment Job Intake Call: Questions, Template and How to Take a Brief That Fills | https://hiring-intelligence.io/en/blog/recruitment-job-intake-call
+    - Recruitment Client Intake Template | Recruit Recap | https://recruitrecap.com/blog/recruitment-client-intake-template
+    - Recruitment Agency Brief Template | https://fileit.com/form-templates/recruitment-agency-brief
+    - How to Brief a Recruiting Agency: Template and Call | https://interviewersignal.com/blog/how-to-brief-a-recruiting-agency
+==== N9_discovery
+  [tinyfish] count=6 err=
+    - Recruitment Lead Generation – 2026 Staffing BD Playbook | https://agency-leads.com/recruiter-tips/recruitment-lead-generation
+    - Client Onboarding Process for Agencies: 6 Steps in the First 14 Days | https://www.youtube.com/watch?v=YZXpcaP6JIQ
+    - How to Nail the Job Briefing Call - Hector | https://thisishector.com/newsletter/4269
+    - Client Onboarding Call Script: What to Say on Your First Call With a New Client | https://onboardmap.com/insights/onboarding/client-onboarding-call-script/
+    - Client Onboarding Questionnaire Guide | PDF | Marketing | https://www.scribd.com/document/834987163/Client-Onboarding-Questionnaire
+    - Effective Customer Onboarding for Agencies (+ Checklist) | https://reply.io/customer-onboarding-for-agencies/
+  [keenable] count=6 err=
+    - How to Run a Recruitment Client Meeting: From First Call to Signed Assignment | https://hiring-intelligence.io/en/blog/recruitment-client-meeting
+    - Client intake call agenda: a 45-minute running order for agency recruiters | https://interviewersignal.com/blog/client-intake-call-agenda
+    - How to run a discovery call that actually works | https://newsletter.recruitmentmentors.com/p/mastering-discovery-part-two
+    - Job Brief Call Questions: What Recruiters Ask a Client | https://asidehq.app/blog/job-brief-call-questions-what-recruiters-ask-a-client
+    - 2026 Intake Call Playbook: 27 Questions to Kill Bad Searches | https://recruithacker.com/blog/2026-recruiter-intake-call-playbook-27-questions
+    - Recruiter Intake Meeting: Agenda, Questions, Brief | Leonar | https://leonar.app/blog/recruiter-intake-meeting
+==== N10_jd_quality
+  [langsearch] count=6 err=
+    - Why rejected candidates vanish from your data. | https://content.metaview.ai/does-strongest-resume-win-interview/
+    - Job Description Checklist for Better Candidate Screening | https://resumeautopsy.com/blog/job-description-checklist-candidate-screening
+    - How to Write a Job Description That AI Can Screen Effectively | https://aicvscreening.com/blog/how-to-write-a-job-description-that-ai-can-screen-effectively
+    - Writing Clear and Effective Job Descriptions: A Beginner’s Guide | https://www.shrm.org/in/topics-tools/news/blogs/beginners-guide-clear-effective-job-description
+    - Free Job Description Generator | Create Professional Job Postings in Seconds | https://magicpeople.ai/hr-tools/job-description/
+    - How to Write an Effective Job Description | https://www.workforcehub.com/blog/how-to-write-an-effective-job-description
+  [keenable] count=6 err=
+    - Quantifying Algorithmic Friction in Automated Resume Screening Systems | https://arxiv.org/html/2602.04087
+    - Job Descriptions for AI Screening: Must-Haves That Score | https://hirerabbit.ai/blog/write-job-description-for-ai-screening
+    - Must-have vs nice-to-have: how to write job requirements that find the right people | https://sortthestack.com/blog/must-have-vs-nice-to-have
+    - How to Improve Candidate Screening Accuracy: A Framework for More Reliable Shortlists | https://taggd.in/blogs/candidate-screening-accuracy
+    - oae.uic.edu/wp-content/uploads/sites/32/2022/10/Developing-Screening-Criteria.pdf | https://oae.uic.edu/wp-content/uploads/sites/32/2022/10/Developing-Screening-Criteria.pdf
+    - A Framework for ArtificialFrictional Unemployment and Information Asymmetry inAutomated Re | https://arxiv.org/html/2601.14534v2
+==== N11_success_profile
+  [tinyfish] count=6 err=
+    - Success Profile: Know what success looks like in any job | https://ddiworld.com/solutions/success-profile
+    - What is a success profile in hiring? | Findem | https://findem.ai/glossary/success-profile
+    - Success Profiles | LDN International | https://ldninternational.com/define/success-profiles
+    - How to Build a Candidate Success Profile: A Step-by-Step Guide | JobTwine | https://jobtwine.com/blog/how-to-build-candidate-success-profile-a-step-guide
+    - Why Your Job Descriptions Could Be Harming Your Hiring Prospects | https://ews-o.com/2020/02/14/why-your-job-descriptions-could-be-harming-your-hiring-prospects
+    - Candidate success profile template: an ideal candidate profile written from the work | https://interviewersignal.com/blog/candidate-success-profile-template
+  [langsearch] count=6 err=
+    - Success Profiles: A Better Way to Define Hiring Success | https://directrecruiters.com/hiring-manager-advice/success-profile-for-hiring/
+    - The Success Profile – The Foundation For Hiring Exceptional Talent | https://leadershipgym.com/micro-courses/the-success-profile-the-foundation-for-hiring-exceptional-talent
+    - The Most Dangerous Threat to Your Startup Hiring Efforts | https://andyjagoe.com/the-most-dangerous-threat-to-your-startup-hiring-efforts/
+    - Define Success Before Job Posting: Philie Hiring Guide | https://www.skillfuel.com/printing-consultant-defining-success-outcomes-jobs
+    - Blog | https://stage3.breomedia.com/job-description-vs-success-profile/
+    - What Is A Success Profile? | https://www.qualee.com/hr-glossary/success-profile
+==== N12_positioning
+  [tinyfish] count=6 err=
+    - Agenda Template and Questions to Ask | https://cs-recruiters.com/resources/industry-trends/intake-meeting-agenda
+    - How to run an intake meeting (recruiting kickoff) | https://dover.com/hiring-guides/how-to-run-an-intake-meeting
+    - How to Prepare for Sales Interviews to Land The Job - Amy Volas - Medium | https://avenuetalentpartners.medium.com/how-to-prepare-for-sales-interviews-to-land-the-job-9e1cc23233b4
+    - VP of Sales Interview Questions: How to Pass Executive Rounds, Build Pipelines, and Land t | https://www.youtube.com/watch?v=HnHa4hxyF1o
+    - Sales Recruiting Playbook 2026: Process, Scorecards & KPIs | https://prospeo.io/s/sales-recruiting
+    - Sales Hiring Interview Loop Design for AE Roles in 2027 | https://pulserevops.com/revenue-architecture/ra0256
+  [keenable] count=6 err=
+    - The Sales Recruitment Intake Meeting: 12 Questions That Prevent a Bad Search | https://sacore.io/blog/sales-recruitment-intake-meeting
+    - How to conduct an effective hiring manager intake session | https://ml6.ca/how-to-conduct-an-effective-hiring-manager-intake-session
+    - Agenda Template and Questions to Ask | https://cs-recruiters.com/resources/industry-trends/intake-meeting-agenda
+    - The TA.guru Blueprint: Candidate Screening Template | https://ta.guru/the-ta-guru-blueprint-candidate-screening-template
+    - How to Build a Recruiting Intake Form for SaaS SDRs and AEs | https://ultratalent.com/blog/recruiting-intake-form-saas-sales
+    - Recruiting 101: 5 Tips for Better Communication with Hiring Managers | https://shrm.org/topics-tools/news/talent-acquisition/recruiting-101-5-tips-better-communication-hiring-managers
+==== N13_mismatch_cost
+  [langsearch] count=6 err=
+    - What is the cost of a bad hire? | http://kenmalekassociates.com/what-is-the-cost-of-a-bad-hire/
+    - Cost of a bad hire calculator | https://applisolutions.com/cost-of-a-bad-hire-calculator
+    - The True Cost of a Bad Hire: How AI Screening Reduces Mis-Hires | Outhire | https://outhire.ai/blog/cost-of-bad-hire-ai-screening
+    - Cost of a Bad Hire Calculator | https://salarybox.in/cost-of-a-bad-hire-calculator/
+    - The Real Cost of a Bad Hire — And How to Stop Making Them (2026) | https://resreader.com/en/blog/the-real-cost-of-a-bad-hire-and-how-to-stop-making-them-2026
+    - The Real Cost of a Mis-Hire: Financial Breakdown (2026) | Testlify | https://testlify.com/the-real-cost-of-a-mis-hire
+  [keenable] count=6 err=
+    - The rising costs of a bad hire | https://roberthalf.com/au/en/about/press/rising-costs-bad-hire
+    - Cost of a Bad Hire 2026: What the Data Really Shows | https://workinsiders.com/cost-of-a-bad-hire
+    - The True Cost of a Bad Hire: What the Research Actually Shows | https://5profiler.com/research/cost-of-a-bad-hire
+    - The True Cost of a Bad Hire and How to Calculate It | https://rng.group/the-true-cost-of-a-bad-hire
+    - The Cost Of A Bad Hire [2026]: How Bad Hires Impact Business - Zippia | https://zippia.com/advice/average-cost-of-a-bad-hire
+    - What a Bad Hire Really Costs Your Company in 2026 | https://frontlinesourcegroup.com/blog-what-a-bad-hire-really-costs-your-company-in-2026.html
+==== N14_intake_AI
+  [tinyfish] count=6 err=
+    - Intake notes to job description (AI) | AI glossary in practice | https://aiwithmichal.com/ai-glossary-in-practice/intake-to-jd-ai
+    - AI and Automation in recruitment | https://humanainternational.com/ai-and-automation-in-recruitment/
+    - AI Based Recruitment: What Changes, What Stays Human - NOVAIO | https://novaio.ca/blog/ai-based-recruitment/
+    - hiregen.com/academy/resources/02-job-profile-extraction-prompt.md | https://hiregen.com/academy/resources/02-job-profile-extraction-prompt.md
+    - Job Intake Automation for Hiring Teams | Beam AI | https://beam.ai/use-cases/job-intake-automation-for-hiring-teams
+    - 10 AI Recruitment Tasks that perform better than humans - Tallenxis.com | https://tallenxis.com/resources/10-recruitment-tasks-ai-does-better-than-humans-and-5-it-doesnt/
+  [langsearch] count=6 err=
+    - Hiring Process Automation: The 6-Stage Framework for 2026 HR Teams | https://www.klearskill.com/resources/blog/hiring-process-automation-guide
+    - Structured Job Intake: Replace Vague Job Descriptions With Precision Role Briefs | https://tal.co/platform/job-intake
+    - Job Intake Automation for Hiring Teams | Beam AI | https://beam.ai/use-cases/job-intake-automation-for-hiring-teams
+    - AI Job Order Intake Spec Generator | https://evoradar.ai/idea/SWEEP-0624
+    - Case Pattern: AI Recruitment Screening for a Large Enterprise HR Department | AI Solutions | https://ai-solutions.wiki/case-patterns/recruitment-screening-hr
+    - Current - Issue | https://www.indjcst.com/current-issue/autonomous-ai-hiring-agent-using-llm-machine-learning-and-graph-based-recommendation?section=FullArticle
+==== N15_playbooks
+  [tinyfish] count=6 err=
+    - Direct Sourcing Recruitment Guide | PDF | Recruitment | Web Search Engine | https://www.scribd.com/document/15865575/The-Sourcers-Playbook-Free-Preview
+    - Recruitment Process Flowchart | PDF | Labor | Workplace | https://www.scribd.com/document/836777437/Recruitment-Flowchart
+    - https://regis365.sharepoint.com/sites/HRInfo/Share... | https://regis365.sharepoint.com/sites/HRInfo/Shared%20Documents/Staffing/Hiring%20Manager%20Guide%20to%20Create%20a%20Job%20Requisition%20in%20Workday%206.25.19.pdf
+    - The-Technical-Hiring-Playbook.pdf | https://discover.codesignal.com/rs/659-AFH-023/images/The-Technical-Hiring-Playbook.pdf
+    - Talent Acquisition Templates 1668435500 | PDF | https://www.scribd.com/document/780709305/Talent-Acquisition-Templates-1668435500
+    - Recruiter's Kit: A Structured Guide | PDF | Recruitment | Evaluation | https://www.scribd.com/document/906160697/Recruiters-Kit-Quick-Guide-Table-Updated-1
+  [keenable] count=6 err=
+    - recruitconsult.net/wp-content/uploads/2018/03/Chapter-5-Example-HM-Manager-Intake-Meeting- | https://recruitconsult.net/wp-content/uploads/2018/03/Chapter-5-Example-HM-Manager-Intake-Meeting-Success-Practices-Checklist.pdf
+    - Requisition Intake Runbook and Form Library | https://wintechub.com/requisition-intake-runbook-and-form-library
+    - Intake Call Playbook: Stop Req Rework Before It Starts | https://recruithacker.com/blog/intake-call-playbook-stop-req-rework
+    - Recruitment Agency SOP from Intake to Shortlist | https://harmonyhr.org/hub/agency-sop-intake-to-shortlist.html
+    - How to Standardize Your Hiring Process | IQTalent | https://info.iqtalent.com/resource/process-standardization-playbook
+    - Recruiting Intake Process (Sample Guides) | Seramount | https://seramount.com/resources/recruiting-intake-meeting-process-sample-guide
+==== N16_ru_intake
+  [ddgs] count=6 err=
+    - Анкета-заявка на подбор персонала: образец 2026 | https://prodogovory.ru/spravochnye-dokumenty/zadaniya-i-spetsifikatsii/anketa-zayavka-na-podbor-personala
+    - Бриф на подбор персонала: что рекрутеру-фрилансеру уточнить у ... | https://huntme.partners/ru/brif-na-podbor-personala-chto-rekruteru-frilanseru-utochnit-u-zakazchika/
+    - Заявка на подбор персонала: образец, шаблон и заполнение ... | https://bad-guys.ru/blog/zayavka-na-podbor-personala/
+    - Шаблон: список вопросов для брифа нанимающего менеджера ... | https://huntflow.media/how-to-brief/
+    - Заявка на подбор персонала: образец и зачем нужна | https://huntflow.media/gde-zayavku-ostavlyali-tuda-i-idite/
+    - Заявка на персонал: образец, бриф, подбор, аутсорсинг и ... | https://www.guestworkers.ru/blog/zayavka-na-personal-obrazets-brif-podbor-autsorsing-i-autstaffing/
+  [keenable] count=6 err=
+    - Шаблон заявки на подбор сотрудника: от бизнес-задачи до критериев выбора. Автор Ксения Дми | https://hrtime.ru/material/shablon-zaiavki-na-podbor-sotrudnika-ot-biznes-zadachi-do-kriteriev-vybo-171987
+    - Бриф на подбор персонала: 8 вопросов для заказчика | https://personal-poisk.ru/blog/kak-sostavit-brief-na-podbor-sotrudnika
+    - Шаблон заявки на подбор | https://hh.ru/blog/shablon-zayavki-na-podbor
+    - Заявка на подбор персонала: шаблон и пример для руководителя | https://recrio.ru/blog/zayavka-na-podbor-personala
+    - Заявка на подбор персонала: образец 2026 | B2B Personal | https://b2bperson.ru/zayavka-na-podbor-personala-obrazec-2026
+    - Как составить заявку на подбор персонала: шаблон для работодателя | https://kadri.pro/materialy/zayavka-na-podbor-personala
+==== N17_ru_agency
+  [ddgs] count=6 err=
+    - Пример вопросов для снятия заявки у заказчика. Автор Мария | https://hrtime.ru/material/primer-voprosov-dlia-sniatiia-zaiavki-u-zakazchika-34313/
+    - Список вопросов для снятия заявки на подбор | https://huntflow.media/how-to-brief/
+    - Шаблон заявки на подбор специалиста. Автор Инесса Шелест, IT ... | https://hrtime.ru/material/shablon-zaiavki-na-podbor-spetsialista-115642/
+    - Как грамотно снять заявку на вакансию | Бриф с заказчиком ... | https://www.youtube.com/watch?v=pwsV4iuiBuU
+    - Бриф: как составить, пример и шаблон для компании – Strive | https://striveapp.ru/posts/brif
+    - Пример вопросов для снятия заявки у заказчика | https://itanddigital.ru/bloghrconsulting/tpost/v9om1f9pp1-primer-voprosov-dlya-snyatiya-zayavki-u
+  [keenable] count=6 err=
+    - что это, как работает и кому выгодно | https://giport.ru/sovet/business-services-tips/career-tips/vneshnij-hr-otdel-ot-a-do-ya-kak-rabotayut-agentstva-po-podboru-personala-i-komu-oni-realno-nuzhny
+    - Как научиться понимать требования бизнеса к вакансии, чтобы находить подходящих кандидатов | https://huntflow.media/kak-ponyat-potrebnost-biznesa
+    - Заявка на подбор персонала | пример заполнения | HR-агентство 1СЕО | https://1ceo.su/articles/zayavka-na-podbor-personala-zachem-nuzhna-i-kak-ee-zapolnit
+    - Передача кадрового администрирования провайдеру: регламенты и контроль | https://profipersonal.ru/news/pereda
+    - Образец заявки на персонал | https://ca-em.ru/podbor-personala/zayavka.html
+    - Этапы подбора персонала: от заявки до выхода… — «Адепта» | https://kadrovoe-agentstvo-top.ru/blog/kak-rabotaet-podbor-poshagovo
+==== N18_360
+  [langsearch] count=6 err=
+    - Connecting hiring managers and recruiters | https://business.linkedin.com/hire/resources/talent-strategy/recruiter-hiring-manager-relationships
+    - A Consultative Approach to Working with Recruiters – AIRS Training | https://airsdirectory.com/products/a-consultative-approach-to-working-with-recruiters
+    - Podcast | https://nahcr.connectedcommunity.org/news-and-events/podcast
+    - Winning Over Hiring Managers | https://airsdirectory.com/products/winning-over-hiring-managers-1
+    - Hiring Manager Experience | https://learning.inhouserecruitment.co.uk/course/hiring-manager-experience
+    - What is hiring manager partnership and why it matters | https://therecruitmentalternative.com.au/what-is-hiring-manager-partnership-and-why-it-matters/
+  [tinyfish] count=6 err=
+    - Goodwin Recruiting: Direct-Hire Recruiting Firm | https://www.goodwinrecruiting.com/
+    - How to Build Trust with Hiring Managers in First Weeks | https://www.linkedin.com/posts/rajghir_one-of-the-most-important-things-i-have-learned-activity-7363848823728656384-HXAX
+    - How Consultative Recruiting Drives Better Recruiting Results - Comeet Blog | https://comeet.co/blog/how-consultative-recruiting-drives-better-recruiting-results
+    - Talent on Tap | Intake Meetings | https://www.youtube.com/watch?v=W04zuGCQbEQ
+    - How Top Hiring Managers Partner with Recruiting Firms | https://rwr.com/2026/02/06/hiring-managers-executive-search-partnership/
+    - How recruiters can move past taking hiring managers’ orders — and become trusted advisors | https://hrdive.com/news/how-recruiters-hiring-managers-work-together/752240
+saved: C:/Users/givi5/.zcode/cli/mcp/search-engines/intake_results.json
