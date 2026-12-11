@@ -1,0 +1,12 @@
+{
+  "vacancy_type": "specialist",
+  "client_name": "Пример: производственная компания",
+  "role_summary": "Руководитель отдела качества",
+  "business_goal": "",
+  "must_have": ["Опыт руководства отделом ОТК от 3 лет"],
+  "nice_to_have": ["Опыт сертификации ISO 9001"],
+  "salary_range": "",
+  "deadline": "",
+  "process": "",
+  "authorized_contact": "Директор по производству"
+}
