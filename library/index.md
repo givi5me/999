@@ -1,6 +1,6 @@
 # Библиотека материалов — указатель
 
-Обновлено: 2026-12-11 · Всего позиций: 199 · Успешно: 170
+Обновлено: 2026-12-11 · Всего позиций: 200 · Успешно: 170
 
 ## Коды продуктовых направлений
 
@@ -26,6 +26,7 @@
 | undp-effective-negotiation.pdf | [UNDP: Effective Negotiation (PDF)](https://undp.org/sites/g/files/zskgke326/files/2021-04/effe_negotia.pdf) | P5,P6 | ok |
 | usc-negotiation-theory-review.pdf | [USC: Negotiation Theory and Practice — literature review (PDF)](https://dornsife.usc.edu/phd-academy/wp-content/uploads/sites/91/2023/10/Negotiation_Theory_LitReview.pdf) | P7,P9 | ok |
 | worldbank-negotiation-manual.pdf | [UK/World Bank: Negotiation — training manual (PDF)](https://assets.publishing.service.gov.uk/media/57a08b4540f0b652dd000bca/Negotiationweb.pdf) | P5,P6 | ok |
+| ebs-kennedy-negotiation-quiz.md | [EBS: Negotiation quiz (Гэвин Кеннеди) — 10 вопросов, осёл/овца/лиса/сова](http://www.ebsglobal.net/programmes/negotiation-quiz.html) | P5,P6,P9,P10 | ok |
 
 ## 20_tactics — Тактики: якоря, уступки, hardball, эндгейм, порядок вопросов
 

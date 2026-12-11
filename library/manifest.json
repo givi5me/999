@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11",
-  "count": 199,
+  "generated": "2026-12-12",
+  "count": 200,
   "purposes_legend": {
     "P1": "Тренажёр/коуч с ИИ-партнёром",
     "P2": "Live-assist: подсказки в реальном времени",
@@ -2692,6 +2692,20 @@
       "status": "HTTP 404",
       "bytes": 0,
       "sha256": ""
+    },
+    {
+      "cluster": "10_canon",
+      "file": "ebs-kennedy-negotiation-quiz.md",
+      "url": "http://www.ebsglobal.net/programmes/negotiation-quiz.html (Wayback 2009-10-13)",
+      "title": "Edinburgh Business School: Negotiation quiz (Gavin Kennedy) — 10 ситуационных вопросов с разбором (рус. изд. курса: «Переговоры. Полный курс»)",
+      "purposes": "P5,P6,P9,P10",
+      "kind": "html",
+      "license": "архивная копия официального теста EBS, учебное использование",
+      "note": "Фирменный тест Кеннеди: осёл/овца/лиса/сова; диагностика интуиций переговорщика",
+      "status": "ok",
+      "bytes": 12585,
+      "sha256": "786620f23f13f1f3",
+      "content_type": "text/markdown"
     }
   ],
   "ok": 164
