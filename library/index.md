@@ -1,6 +1,6 @@
 # Библиотека материалов — указатель
 
-Обновлено: 2026-12-11 · Всего позиций: 185 · Успешно: 164
+Обновлено: 2026-12-11 · Всего позиций: 199 · Успешно: 170
 
 ## Коды продуктовых направлений
 
@@ -244,6 +244,20 @@
 | strongercv-century-research.html | [Structured vs unstructured interviews: a century of research](https://strongercv.com/blog/structured-interview-research) | P10,P6,P7 | ok |
 | uiowa-oh-postlethwaite-schmidt-2012.pdf | [Oh, Postlethwaite, Schmidt 2012: structured .44 vs unstructured .33 (PDF)](https://biz.uiowa.edu/faculty/fschmidt/meta-analysis/Oh_Postlethwaite_Schmidt_2012.pdf) | P10,P7,P9 | ok |
 | yale-illegal-questions.html | [Yale OCS: Illegal Interview Questions](https://ocs.yale.edu/channels/illegal-interview-questions/) | P10,P8 | ok |
+| behavioral-anchor-rating-scales.md | [NIH: Behaviorally Anchored Rating Scales (BARS) — методика](https://www.ncbi.nlm.nih.gov/books/NBK99693/) | P10,P7,P9 | ok |
+| behavioral-event-interviewing.pdf | [OPM: Behavioral Event Interviewing (официальный гайд, PDF)](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/behavioral-event-interviewing.pdf) | P10,P6,P8 | HTTP 404 |
+| competency-based-interview-shb.md | [Competency-Based Interviewing Guide (Scribd, preview)](https://www.scribd.com/document/382004478/Competency-Based-Interviewing-Guide) | P10,P6 | ok |
+| competency-framework-template.md | [CIPD: Competence Frameworks Factsheet (UK профессиональный стандарт)](https://www.cipd.org/knowledge/fundamentals/people/development/competence-frameworks-factsheet) | P10,P6,P9 | HTTP 404 |
+| fz152-personal-data.md | [ФЗ-152 «О персональных данных» (обработка при найме)](https://www.consultant.ru/document/cons_doc_LAW_15230/) | P10,P8 | HTTP 404 |
+| gosuslugi-hiring-rules.md | [Госуслуги: Приём на работу — пошаговая инструкция для работодателя](https://www.gosuslugi.ru/600055/1/form) | P10,P6,P8 | ok |
+| greenhouse-structured-hiring-blueprint.pdf | [Greenhouse: Structured Hiring 101 Blueprint (PDF)](https://cdn.prod.website-files.com/66bf84e70c6fc57dbbe0187e/6a739e9113ff6a87a262c08c_UK_Structured%20hiring%20101_Blueprint_07_22_26_compressed.pdf) | P10,P5,P6 | ok |
+| shrm-structured-interview-guide.md | [SHRM: Structured Interview Guide (шаблоны, шкалы оценки)](https://www.shrm.org/resourcesandtools/tools-and-samples/interview-questions/pages/structuredinterviewguide.aspx) | P10,P6,P8 | HTTP 404 |
+| star-interview-questions-catalog.md | [Toggl Hire: STAR Interview Questions Catalog (по компетенциям)](https://www.toggl.com/hire/resources/star-interview-questions) | P10,P6 | HTTP 404 |
+| star-method-guide.md | [Indeed: STAR Method for Behavioral Interviewing](https://www.indeed.com/career-advice/interviewing/star-method-interview) | P10,P6,P9 | HTTP 403 |
+| structured-interview-scorecard-template.md | [AIHR: Interview Scorecard Template + примеры](https://www.aihr.com/blog/interview-scorecard/) | P10,P5,P9 | ok |
+| tk-rf-art25.md | [ТК РФ ст. 25 — основания и порядок заключения трудового договора](https://www.consultant.ru/document/cons_doc_LAW_61801/) | P10,P8 | HTTP 404 |
+| tk-rf-art64.md | [ТК РФ ст. 64 — запрет дискриминации при заключении трудового договора (КонсультантПлюс)](https://www.consultant.ru/document/cons_doc_LAW_61801/) | P10,P8 | ok |
+| tk-rf-art70.md | [ТК РФ ст. 70 — испытательный срок при приёме на работу](https://www.consultant.ru/document/cons_doc_LAW_61801/) | P10,P8 | HTTP 404 |
 
 ## 18_hiring_ai — AI в найме: регулирование, бейас, автоматизация
 
