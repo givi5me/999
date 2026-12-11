@@ -1,0 +1,3 @@
+key prefix: fc-64c22
+status: 410
+{"success":false,"code":"ENDPOINT_REMOVED","error":"/v1/scrape is deprecated. Use /v2/scrape instead. See https://docs.firecrawl.dev/migrate-to-v2.","detail":"/v1/scrape is deprecated. Use /v2/scrape instead. See https://docs.firecrawl.dev/migrate-to-v2.","replacement":"/v2/scrape","documentation_url":"https://docs.firecrawl.dev/migrate-to-v2"}

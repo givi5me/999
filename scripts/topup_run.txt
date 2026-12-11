@@ -1,0 +1,52 @@
+[                 ok (scrape)] 30_psych/nejo-with-feeling.md
+[                 ok (scrape)] 70_training/nejo-games-claims-frames.md
+[                 ok (scrape)] 70_training/nejo-art-of-exercise-design.md
+[                 ok (scrape)] 70_training/nejo-backtable-bots.md
+[                 ok (scrape)] 50_evidence/pnas-ai-negotiation-competition.md
+[                 ok (scrape)] 50_evidence/msci-warmth-counterproductive.md
+[                 ok (scrape)] 15_hiring_as_negotiation/wiley-extreme-anchor-salary.md
+[                 ok (scrape)] 15_hiring_as_negotiation/pubmed-precise-anchors-salary.md
+[                 ok (scrape)] 17_hiring_practice/researchgate-interviews-bias.md
+[                 ok (scrape)] 40_ethics_power/columbia-four-horsemen-power.md
+[               scrape failed] 16_intake/uic-screening-criteria.md
+[               scrape failed] 20_tactics/adrtoolbox-10-hard-bargaining.md
+[               scrape failed] 15_hiring_as_negotiation/nber-f245740-negotiation-gender.md
+[               scrape failed] 96_tools/corlova-zopa-calculator.md
+[                          ok] 16_intake/kurums-intake-questions.html
+[                    HTTP 404] 16_intake/noota-intake-guide.html
+[                          ok] 16_intake/foundire-kickoff.html
+[                          ok] 16_intake/goperfect-hm-intake.html
+[                          ok] 16_intake/canvider-15-questions.html
+[                          ok] 16_intake/sorinai-intake-form.html
+[                          ok] 16_intake/taptalent-intake-form.html
+[                          ok] 16_intake/ntrvsta-intake-form.html
+[                          ok] 16_intake/vergehr-requisition.html
+[                          ok] 16_intake/pitchnhire-kickoff-agenda.html
+[                          ok] 16_intake/formspace-requisition-form.html
+[                          ok] 16_intake/weeve-role-kickoff.html
+[                          ok] 16_intake/wintechub-runbook.html
+[ERROR SSLError: HTTPSConnectionPool(host='recruitconsult.net', port=443): Max retries exceeded w] 16_intake/recruitconsult-intake-checklist.pdf
+[                          ok] 16_intake/seramount-intake-sample-guide.html
+[                          ok] 16_intake/iqtaalent-standardization.html
+[                          ok] 16_intake/rentarecruiter-effective-intake.html
+[                          ok] 16_intake/hirin-ai-intake.html
+[                          ok] 16_intake/candidate-fyi-intake.html
+[                          ok] 16_intake/recruithacker-req-rework.html
+[                          ok] 16_intake/linkedin-hm-relationships.html
+[                          ok] 16_intake/highfive-agency-fees.html
+[                    HTTP 404] 16_intake/comeet-consultative.html
+[                          ok] 16_intake/hrdive-trusted-advisors.html
+[ERROR ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without] 16_intake/ta-guru-screening-template.html
+[                          ok] 16_intake/ultratalent-saas-intake.html
+[                          ok] 16_intake/hector-briefing-call.html
+[                          ok] 16_intake/corengish-recruitment-brief.html
+[                          ok] 15_hiring_as_negotiation/pon-meet-salary-expectations.html
+[                          ok] 15_hiring_as_negotiation/ncmr-first-offers-anchoring.html
+[                          ok] 17_hiring_practice/uiowa-oh-postlethwaite-schmidt-2012.pdf
+[                          ok] 17_hiring_practice/strongercv-century-research.html
+[                      cached] 17_hiring_practice/opm-structured-interviews.html
+[                          ok] 96_tools/infobooks-29-negotiation-books.html
+[                          ok] 96_tools/doabooks-directory.html
+
+saved topup_log.txt; manifest + index rebuilt
+exit=0
