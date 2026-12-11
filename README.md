@@ -17,6 +17,7 @@ docs/
   05-recruiter-interview-playbook.md    — ПЛЕЙБУК РЕКРУТЕРА: собеседование по стадиям (П1)
   06-hiring-manager-checklist.md        — ЧЕК-ЛИСТ ЗАКАЗЧИКУ: структурированное интервью (П2)
   07-intake-kit.md                      — INTAKE-КИТ: форма + встреча + границы автоматизации (П3)
+  08-assistants-and-division-of-labor.md — КТО И КАК ПОМОГАЕТ: каркасы/LLM/библиотека/люди + промпты
 library/
   10_canon/          — канон переговоров (Getting to Yes, мануалы WB/UNDP, PON)
   15_hiring_as_negotiation/ — найм как переговоры: сигналинг, directed search, офферы
@@ -71,6 +72,14 @@ scripts/ (скоро)    — обновление библиотеки
   Черновик для рекрутера — суждение остаётся за человеком.
   Использование: `python scripts/intake_generator.py <форма.json> -o script.md`
   (пример формы — `scripts/sample_intake_form.json`).
+- **`profile_generator.py`** — профиль поиска (success profile draft: must-have с
+  проверками, компетенции со STAR-вопросами и BARS-якорями) + план структурированного
+  интервью с заказчиком (калибровка) + план интервью с кандидатом (скоркард); при
+  передаче резюме (`--resume file.txt`) — автоматический разбор периодов: перерывы,
+  короткие stint'ы, частые переходы. Черновики — решение за рекрутером.
+  Использование: `python scripts/profile_generator.py <форма.json> [--resume r.txt] -o profile.md`
+- Готовые промпты для LLM-помощника (якоря BARS, перевод требований, банки STAR,
+  разбор резюме, prep-брифинг кандидата) — `docs/08-assistants-and-division-of-labor.md`.
 
 ## Ключевые выводы
 
