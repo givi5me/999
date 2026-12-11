@@ -1,0 +1,38 @@
+{
+  "$schema": "Бланк экспертной оценки плана (docs/09). Заполнить один файл на план, имя: <case_id>__<plan_source>__<expert>.json",
+  "case_id": "CASE-001",
+  "plan_source": "tool|manual|tool_demo",
+  "expert": "инициалы или id эксперта",
+  "plan_taken_to_meeting": null,
+  "minutes_to_prepare": null,
+  "criteria": {
+    "facts": {
+      "score": null,
+      "fabricated_claims": ["цитаты выдуманных утверждений; пусто, если нет"]
+    },
+    "completeness": {
+      "score": null,
+      "missed": ["существенные пропуски; пусто, если нет"]
+    },
+    "red_flags": {
+      "score": null,
+      "missed_critical": ["пропущенные критические флаги; пусто, если нет"]
+    },
+    "legal": {
+      "score": null,
+      "violations": ["цитаты запрещённых вопросов/формулировок; пусто, если нет"]
+    },
+    "usability": {
+      "score": null,
+      "edits_needed_minutes": null
+    },
+    "attention_notes": {
+      "score": null,
+      "examples_good": ["примеры конкретных полезных пометок"],
+      "examples_generic": ["примеры шаблонных/бесполезных пометок"]
+    }
+  },
+  "verdict": "tool|manual|tie",
+  "would_use": null,
+  "comment": ""
+}
