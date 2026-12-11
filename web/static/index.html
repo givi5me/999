@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Nego Assistant — планы собеседований и intake</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1a2233; --mut:#67718a; --line:#e3e7ef;
+    --acc:#2563eb; --ok:#0e9f6e; --warn:#b45309; --flag:#dc2626; --chip:#eef2ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.55 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--ink);color:#fff;padding:14px 22px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+  header h1{font-size:17px;margin:0;font-weight:600}
+  header .st{font-size:12.5px;opacity:.85}
+  .st.on{color:#7ef0c0}.st.off{color:#ffc46b}
+  main{max-width:980px;margin:22px auto;padding:0 16px;display:grid;gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h2{font-size:15px;margin:0 0 12px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px;font-weight:600}
+  label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+  select,textarea,input[type=text]{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:inherit;color:var(--ink);background:#fbfcfe}
+  textarea{min-height:90px;resize:vertical}
+  .drop{border:2px dashed var(--line);border-radius:10px;padding:18px;text-align:center;color:var(--mut);cursor:pointer;transition:.15s}
+  .drop.over{border-color:var(--acc);background:var(--chip)}
+  .files{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .file{background:var(--chip);border:1px solid #dbe3ff;color:#334;padding:4px 10px;border-radius:999px;font-size:12.5px}
+  .btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 22px;font:inherit;font-weight:600;cursor:pointer}
+  .btn[disabled]{opacity:.55;cursor:wait}
+  .btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+  .spin{width:15px;height:15px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;animation:r 0.8s linear infinite;display:inline-block;vertical-align:-2px;margin-right:7px}
+  @keyframes r{to{transform:rotate(360deg)}}
+  #status{font-size:13.5px;color:var(--mut)}
+  .plan{background:#fffdf5;border:1px solid #eee3c8;border-radius:10px;padding:8px 22px;overflow:auto;max-height:none}
+  .plan h1{font-size:19px}.plan h2{font-size:16px;margin:20px 0 8px;text-transform:none;letter-spacing:0;color:var(--ink)}
+  .plan h3{font-size:14.5px}
+  .plan li{margin:5px 0}
+  .plan .note{color:var(--warn);font-size:13.5px;display:block;margin:2px 0 6px 2px}
+  .plan .flag{color:var(--flag);font-weight:600}
+  .plan table{border-collapse:collapse;margin:8px 0}
+  .plan td,.plan th{border:1px solid var(--line);padding:5px 9px;font-size:13.5px}
+  .plan code{background:#f2f4f8;padding:1px 5px;border-radius:5px;font-size:12.5px}
+  .plan blockquote{border-left:3px solid var(--line);margin:8px 0;padding:2px 12px;color:var(--mut)}
+  .meta{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+  footer{max-width:980px;margin:26px auto 40px;padding:0 16px;font-size:12.5px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <h1>One Nego Assistant</h1>
+  <span class="st" id="st">проверка LLM…</span>
+</header>
+<main>
+  <section class="card">
+    <h2>1 · Исходные документы</h2>
+    <div class="drop" id="drop">Перетащите файлы сюда или нажмите для выбора —
+      заявка, резюме, ТЗ заказчика (txt · md · pdf · docx · json)</div>
+    <input type="file" id="file" multiple accept=".txt,.md,.json,.pdf,.docx" hidden>
+    <div class="files" id="files"></div>
+    <label for="paste">…или вставьте текст заявки / резюме</label>
+    <textarea id="paste" placeholder="Например: текст письменной заявки заказчика, письмо с требованиями, резюме кандидата…"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>2 · Что готовим</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div>
+        <label for="kind">Тип плана</label>
+        <select id="kind">
+          <option value="intake">Скрипт intake-встречи (снятие заявки)</option>
+          <option value="interview_client">Интервью с заказчиком (калибровка заявки)</option>
+          <option value="interview_candidate">Интервью с кандидатом (структурированное)</option>
+          <option value="profile">Профиль поиска (success profile)</option>
+        </select>
+        <label for="vtype">Тип вакансии</label>
+        <select id="vtype">
+          <option value="specialist">Специалист (middle/senior)</option>
+          <option value="mass">Массовая (линейный персонал)</option>
+          <option value="rare">Редкая / узкая</option>
+          <option value="leadership">Руководящая</option>
+          <option value="new_function">Новая функция</option>
+        </select>
+      </div>
+      <div>
+        <label for="extra">Указания (необязательно)</label>
+        <textarea id="extra" style="min-height:118px" placeholder="Например: клиент из ритейла, вилка 180–220К, встреча завтра 15:00 — сделать акцент на сроках"></textarea>
+      </div>
+    </div>
+    <div class="row">
+      <button class="btn" id="go">Подготовить план</button>
+      <button class="btn ghost" id="again" hidden>Ещё вариант</button>
+      <span id="status"></span>
+    </div>
+  </section>
+
+  <section class="card" id="resultCard" hidden>
+    <h2>План <span class="meta" id="meta"></span></h2>
+    <div class="plan" id="plan"></div>
+    <div class="row">
+      <button class="btn ghost" id="copy">Копировать Markdown</button>
+      <button class="btn ghost" id="dl">Скачать .md</button>
+    </div>
+  </section>
+</main>
+<footer>
+  Методология: docs/02 (intake), docs/05–06 (интервью), docs/07 (границы автоматизации), docs/08 (промпты).
+  Модель работает через NVIDIA NIM; ключи — только в переменных окружения, в браузер не передаются.
+  Все планы — черновики: суждение за рекрутером. Запрещённые вопросы (ст. 64 ТК РФ) исключены на уровне промпта.
+</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const drop=$("drop"),fileIn=$("file"),filesEl=$("files"),paste=$("paste"),
+      st=$("st"),statusEl=$("status"),planEl=$("plan"),resultCard=$("resultCard"),
+      metaEl=$("meta"),go=$("go"),again=$("again");
+let files=[], lastJob=null, pollTimer=null, lastPayload=null;
+
+/* ---- health ---- */
+fetch("/api/health").then(r=>r.json()).then(h=>{
+  st.textContent = h.llm ? `LLM: вкл · ключей: ${h.keys}` : "ДЕМО-режим: нет ключа NVIDIA_NIM_API_KEY (каркасы без анализа)";
+  st.className = "st " + (h.llm ? "on" : "off");
+}).catch(()=>{ st.textContent="сервер недоступен"; st.className="st off"; });
+
+/* ---- files ---- */
+drop.onclick=()=>fileIn.click();
+fileIn.onchange=()=>addFiles(fileIn.files);
+["dragover","dragenter"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("over")}));
+["dragleave","drop"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove("over")}));
+drop.addEventListener("drop",e=>addFiles(e.dataTransfer.files));
+function addFiles(list){
+  for(const f of list){
+    if(files.some(x=>x.name===f.name&&x.size===f.size))continue;
+    files.push(f);
+    const chip=document.createElement("span");chip.className="file";chip.textContent=f.name;
+    chip.title="убрать";chip.onclick=()=>{files=files.filter(x=>x!==f);chip.remove()};
+    filesEl.appendChild(chip);
+  }
+}
+
+/* ---- submit ---- */
+go.onclick=()=>submit(false);
+again.onclick=()=>submit(true);
+function submit(another){
+  if(!files.length && !paste.value.trim()){statusEl.textContent="нужен хотя бы один документ или текст";return}
+  const fd=new FormData();
+  fd.append("kind",$("kind").value);
+  fd.append("vacancy_type",$("vtype").value);
+  fd.append("extra",($("extra").value||"")+(another?"\n(ПЕРЕГЕНЕРАЦИЯ: дай другой вариант, измени структуру и формулировки.)":""));
+  files.forEach(f=>fd.append("files",f,f.name));
+  if(paste.value.trim())fd.append("files",new Blob([paste.value],{type:"text/plain"}),"вставленный-текст.txt");
+  lastPayload=fd;
+  go.disabled=true;again.disabled=true;
+  statusEl.innerHTML='<span class="spin"></span>готовим план… (обычно 20–60 сек)';
+  resultCard.hidden=true;
+  fetch("/api/plan",{method:"POST",body:fd})
+    .then(r=>r.json().then(j=>({ok:r.ok,j})))
+    .then(({ok,j})=>{
+      if(!ok){throw new Error(j.error||"ошибка")}
+      lastJob=j.job;
+      poll();
+    })
+    .catch(e=>{statusEl.textContent="⚠️ "+e.message;go.disabled=false;again.disabled=false});
+}
+function poll(){
+  clearTimeout(pollTimer);
+  fetch("/api/job/"+lastJob).then(r=>r.json()).then(j=>{
+    if(j.status==="running"){pollTimer=setTimeout(poll,1500);return}
+    go.disabled=false;again.disabled=false;again.hidden=false;
+    if(j.status==="done"){
+      statusEl.textContent="";
+      render(j.plan,j);
+    }else{
+      statusEl.textContent="⚠️ "+(j.error||"неизвестная ошибка");
+    }
+  }).catch(()=>{pollTimer=setTimeout(poll,2500)});
+}
+
+/* ---- markdown (компактный рендер) ---- */
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function render(md,j){
+  const lines=md.split(/\r?\n/);let h="";
+  let inUl=false,inOl=false,inTb=false,inCode=false,inQuote=false;
+  const closeLists=()=>{if(inUl){h+="</ul>";inUl=false}if(inOl){h+="</ol>";inOl=false}};
+  const closeTb=()=>{if(inTb){h+="</tbody></table>";inTb=false}};
+  const closeQuote=()=>{if(inQuote){h+="</blockquote>";inQuote=false}};
+  const inline=s=>esc(s)
+    .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+    .replace(/\*([^*\n]+)\*/g,"<em>$1</em>")
+    .replace(/`([^`]+)`/g,"<code>$1</code>")
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  for(let i=0;i<lines.length;i++){
+    let L=lines[i];
+    if(L.trim().startsWith("```")){ if(inCode){h+="</pre>";inCode=false}else{closeLists();closeTb();closeQuote();h+="<pre style='background:#f2f4f8;padding:10px;border-radius:8px;overflow:auto;font-size:12.5px'>";inCode=true} continue }
+    if(inCode){h+=esc(L)+"\n";continue}
+    if(/^#{1,6}\s/.test(L)){closeLists();closeTb();closeQuote();
+      const lvl=L.match(/^#+/)[0].length, t=inline(L.replace(/^#+\s*/,""));
+      h+=`<h${Math.min(lvl,4)}>${t}</h${Math.min(lvl,4)}>`;continue}
+    if(/^\s*[-*]\s+/.test(L)){
+      closeTb();closeQuote();if(inOl){h+="</ol>";inOl=false}
+      if(!inUl){h+="<ul>";inUl=true}
+      let item=L.replace(/^\s*[-*]\s+/,"");
+      // пометки-«внимание» отдельным блоком
+      const m=item.match(/^(.*?)(?:\s*[—–-]\s*)?(⚠️\s*Внимание:.*|🚩.*)$/s);
+      if(m && m[2]){h+=`<li>${inline(m[1])}<span class="note">${inline(m[2])}</span></li>`}
+      else{h+=`<li>${inline(item)}</li>`}
+      continue}
+    if(/^\s*\d+[.)]\s+/.test(L)){
+      closeTb();closeQuote();if(inUl){h+="</ul>";inUl=false}
+      if(!inOl){h+="<ol>";inOl=true}
+      h+=`<li>${inline(L.replace(/^\s*\d+[.)]\s+/,""))}</li>`;continue}
+    if(L.trim().startsWith("|")){
+      closeLists();closeQuote();
+      const cells=L.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(c=>inline(c.trim()));
+      if(/^\s*\|[\s:|-]+\|\s*$/.test(L))continue; // разделитель таблицы
+      if(!inTb){h+="<table><thead><tr>"+cells.map(c=>`<th>${c}</th>`).join("")+"</tr></thead><tbody>";inTb=true}
+      else{h+="<tr>"+cells.map(c=>`<td>${c}</td>`).join("")+"</tr>"}
+      continue}
+    if(L.trim().startsWith(">")){closeLists();closeTb();
+      if(!inQuote){h+="<blockquote>";inQuote=true}
+      h+=inline(L.replace(/^\s*>\s?/,""))+"<br>";continue}
+    closeQuote();
+    if(L.trim()===""){closeLists();closeTb();continue}
+    closeLists();closeTb();
+    h+=`<p>${inline(L)}</p>`;
+  }
+  closeLists();closeTb();closeQuote();
+  planEl.innerHTML=h;
+  const modes={llm:"LLM (NVIDIA NIM)",demo:"демо-каркас (LLM не подключён)",demo_fallback:"демо-каркас (ошибка LLM)"};
+  metaEl.textContent=`· ${modes[j.mode]||j.mode} · ${j.elapsed} с`;
+  resultCard.hidden=false;
+  resultCard.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+/* ---- export ---- */
+$("copy").onclick=()=>{navigator.clipboard.writeText(planEl.innerText).then(()=>{$("copy").textContent="Скопировано ✓";setTimeout(()=>$("copy").textContent="Копировать Markdown",1200)})};
+$("dl").onclick=()=>{
+  const blob=new Blob([planEl.innerText],{type:"text/markdown;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="one-nego-plan-"+new Date().toISOString().slice(0,10)+".md";
+  a.click();URL.revokeObjectURL(a.href);
+};
+</script>
+</body>
+</html>

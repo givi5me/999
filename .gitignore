@@ -1,2 +1,7 @@
 *.tmp
 __pycache__/
+web/uploads/
+web/_server.log
+web/_job.json
+web/_test_plan.md
+*.local
